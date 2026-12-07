@@ -1,6 +1,6 @@
 Configurable properties that control the appearance, behavior, and functionality of tab components for navigation and content organization interfaces.
 
-## Tab Item
+## Nav Tab Item
 
 Properties that define the visual state and interactive behavior of individual tab navigation elements within tabbed interface systems.
 
@@ -25,7 +25,7 @@ Controls the interactive feedback and visual response of the tab item based on u
 - press
 - disabled
 
-### is-active: variant
+### is-active: boolean
 
 Controls the selection state and activation status of the tab item, determining the visual prominence and current content indication.
 
@@ -46,7 +46,7 @@ Controls the visibility of an icon element positioned before the tab label for v
 
 Specifies which icon component to display when has-icon-start property is enabled.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 ### has-badge: boolean
 
@@ -76,11 +76,11 @@ Controls the visibility of an icon element positioned after the tab label for ad
 
 Specifies which icon component to display when has-icon-end property is enabled.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 </CxProp>
 
-## Tab Bar
+## Nav Tabs
 
 Properties that control the layout and presentation structure of tab container elements that organize multiple navigation items.
 
@@ -95,5 +95,9 @@ Controls the visual presentation mode and design treatment of the tab bar contai
 - **top**
 - bottom
 - fancy
+
+### items: slot
+
+Accepts Regular Nav Tab Item instances for the types top and bottom, and Fancy Nav Tab Item instances for fancy.
 
 </CxProp>

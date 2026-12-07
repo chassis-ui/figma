@@ -10,49 +10,46 @@ Specifications for mobile navigation control elements including measurements, co
 
 <CxSpec>
 
-### 1. Control Bar
+### 1. Mobile Nav Control Bar
 
-@style:
-: basic
+@glass:
+: false
 
-hotizontalPadding:
+horizontalPadding:
 : space.context.xsmall
 
 paddingBottom:
-: space.base.10
+: space.unit.10
 
 itemSpacing:
 : space.context.xsmall
 
-@style:
-: glass
+@glass:
+: true
 
-hotizontalPadding:
+horizontalPadding:
 : space.context.medium
 
 _paddingBottom:_
-: space.base.10
+: space.unit.10
 
 itemSpacing:
 : space.context.medium
 
 ### 2. Left Frame
 
-@style:
-: basic
-
 ### 3. Title Frame
 
-@style:
-: basic
+@glass:
+: false
 
-hotizontalPadding:
+horizontalPadding:
 : space.context.xsmall
 
-@style:
-: glass
+@glass:
+: true
 
-hotizontalPadding:
+horizontalPadding:
 : none
 
 ### 4. Right Frame
@@ -69,23 +66,23 @@ Specifications for mobile navigation title elements including measurements, colo
 
 ### 1. Title Text
 
-@variant:
-: any
+@type:
+: basic, subtitle, left, chat, dropdown, trip
 
 fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
 
-@variant:
+@type:
 : large
 
 _fill:_
 : color.context.default.fg-main
 
 typography:
-: font.text.2xlarge.strong
+: font.ui.2xlarge.strong
 
 ### 2. Subtitle Text
 
@@ -93,7 +90,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.strong
+: font.ui.xsmall.normal
 
 </CxSpec>
 
@@ -105,98 +102,152 @@ Specifications for mobile navigation action elements including measurements, col
 
 <CxSpec>
 
-### 1. Action
+### 1. Left Item, Right Item
 
-@variant:
-: default
+@type:
+: parent, leading-icon
 
 verticalPadding:
-: space.base.8
+: space.unit.8
 
 paddingRight:
-: space.base.8
+: space.unit.12
 
 paddingLeft:
-: space.base.8
+: space.unit.8
 
 itemSpacing:
-: space.base.4
+: space.unit.4
 
-@variant:
-: parent, icon-left
+@type:
+: trailing-icon
 
 _verticalPadding:_
-: space.base.8
+: space.unit.8
 
 paddingRight:
-: space.base.12
+: space.unit.8
+
+paddingLeft:
+: space.unit.12
+
+_itemSpacing:_
+: space.unit.4
+
+@type:
+: back, close, menu
+
+_verticalPadding:_
+: space.unit.8
+
+paddingRight:
+: space.unit.8
 
 _paddingLeft:_
-: space.base.8
+: space.unit.8
 
-_itemSpacing:_
-: space.base.4
+itemSpacing:
+: none
 
-@variant:
-: icon-right
+@type:
+: text-basic, text-emphasized
 
-_verticalPadding:_
-: space.base.8
+verticalPadding:
+: space.unit.10
 
 _paddingRight:_
-: space.base.8
+: space.unit.12
 
 paddingLeft:
-: space.base.12
+: space.unit.12
 
-_itemSpacing:_
-: space.base.4
+itemSpacing:
+: none
 
-@variant:
-: text, emphasized
+@type:
+: avatar
 
-_verticalPadding:_
-: space.base.8
+verticalPadding:
+: space.unit.6
 
 paddingRight:
-: space.base.12
+: space.unit.6
 
 paddingLeft:
-: space.base.12
+: space.unit.6
+
+itemSpacing:
+: none
+
+@type:
+: icons, pager
+
+verticalPadding:
+: none
+
+paddingRight:
+: none
+
+paddingLeft:
+: none
 
 _itemSpacing:_
-: space.base.4
+: space.unit.4
 
 ### 2. Icon
 
+@state:
+: active
+
 height:
-: size.base.28
+: size.icon.glyph.large
 
 width:
-: size.base.28
+: size.icon.glyph.large
 
 fill:
-: color.context.default.fg-main
+: color.context.default.icon-main
 
-### 3. Text
+@state:
+: passive
 
-@variant:
-: parent, text, icon-left, icon-right
+_height:_
+: size.icon.glyph.large
+
+_width:_
+: size.icon.glyph.large
 
 fill:
-: color.context.default.fg-main
+: color.context.default.icon-slight
+
+### 3. Label Asset
+
+@type:
+: parent, text-basic, leading-icon, trailing-icon
+
+fill:
+: color.context.default.icon-main
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
-@variant:
-: emphasized
+@type:
+: text-emphasized
 
 _fill:_
-: color.context.default.fg-main
+: color.context.default.icon-main
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
+
+@state:
+: passive
+
+fill:
+: color.context.default.icon-slight
+
+_typography:_
+: font.ui.medium.normal
 
 </CxSpec>
 
@@ -210,28 +261,28 @@ Specifications for mobile navigation utility elements including measurements, co
 
 ### 1. Mobile Nav Segment Bar
 
-hotizontalPadding:
+horizontalPadding:
 : space.context.medium
 
 paddingBottom:
-: space.base.10
+: space.unit.10
 
 itemSpacing:
-: space.context.medium
+: space.unit.0
 
 ### 2. Segment Bar Frame
 
 verticalPadding:
-: space.base.2
+: space.unit.2
 
 horizontalPadding:
-: space.base.2
+: space.unit.2
 
 fill:
 : color.context.default.dim-slight
 
 borderRadius:
-: borderRadius.context.round-36
+: borderRadius.context.full
 
 ### 3. Segment Item
 
@@ -239,39 +290,45 @@ borderRadius:
 : true
 
 verticalPadding:
-: space.base.6
+: space.unit.6
 
 horizontalPadding:
-: space.base.12
+: space.unit.12
 
 fill:
 : color.context.default.bg-main
 
 borderRadius:
-: borderRadius.context.round-32
+: borderRadius.context.full
+
+boxShadow:
+: shadow.elevation.default.10
 
 @active:
 : false
 
 _verticalPadding:_
-: space.base.6
+: space.unit.6
 
 _horizontalPadding:_
-: space.base.12
+: space.unit.12
 
 fill:
 : color.context.default.transparent-color
 
 _borderRadius:_
-: borderRadius.context.round-32
+: borderRadius.context.full
 
-### 4. Text
+boxShadow:
+: shadow.context.none
+
+### 4. Label Asset
 
 fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.small.strong
+: font.ui.small.strong
 
 ### 5. Separator
 

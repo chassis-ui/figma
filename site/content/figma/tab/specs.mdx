@@ -2,7 +2,7 @@ Technical specifications and design system values that define the visual and str
 
 <SpecsLegend />
 
-## Tab Item
+## Nav Tab Item
 
 Specifications for individual tab navigation elements including measurements, colors, typography, and styling attributes. These values define the core appearance and behavior properties for each tab item variant with interactive navigation capabilities.
 
@@ -10,7 +10,10 @@ Specifications for individual tab navigation elements including measurements, co
 
 <CxSpec>
 
-### 1. Tab Item
+### 1. Nav Tab Item
+
+@style:
+: regular
 
 @size:
 : medium
@@ -18,11 +21,59 @@ Specifications for individual tab navigation elements including measurements, co
 verticalPadding:
 : space.context.xsmall
 
+itemSpacing:
+: space.context.small
+
+@style:
+: regular
+
+@size:
+: large
+
+verticalPadding:
+: space.unit.10
+
+itemSpacing:
+: space.context.medium
+
+@style:
+: regular
+
+@size:
+: small
+
+verticalPadding:
+: space.unit.6
+
+itemSpacing:
+: space.context.xsmall
+
+@style:
+: fancy
+
+@size:
+: medium
+
+_verticalPadding:_
+: space.context.xsmall
+
 horizontalPadding:
 : space.context.small
 
-itemSpacing:
+_itemSpacing:_
 : space.context.small
+
+fill:
+: color.context.default.transparent-color
+
+borderRadiusTopLeft:
+: borderRadius.tab.[size]
+
+borderRadiusTopRight:
+: borderRadius.tab.[size]
+
+@style:
+: fancy
 
 @size:
 : large
@@ -36,6 +87,18 @@ horizontalPadding:
 itemSpacing:
 : space.context.medium
 
+fill:
+: color.context.default.transparent-color
+
+borderRadiusTopLeft:
+: borderRadius.tab.[size]
+
+borderRadiusTopRight:
+: borderRadius.tab.[size]
+
+@style:
+: fancy
+
 @size:
 : small
 
@@ -48,7 +111,16 @@ horizontalPadding:
 itemSpacing:
 : space.context.xsmall
 
-### 2. Start Icon
+fill:
+: color.context.default.transparent-color
+
+borderRadiusTopLeft:
+: borderRadius.tab.[size]
+
+borderRadiusTopRight:
+: borderRadius.tab.[size]
+
+### 2. Icon Start
 
 height:
 : size.icon.glyph.[size]
@@ -70,12 +142,6 @@ typography:
 ### 4. Badge Frame
 
 @state:
-: idle, hover, press
-
-opacity:
-: opacity.level.solid
-
-@state:
 : disabled
 
 opacity:
@@ -83,7 +149,7 @@ opacity:
 
 ### 5. Dropdown Caret
 
-@variant:
+@size:
 : medium
 
 height:
@@ -95,7 +161,7 @@ width:
 fill:
 : color.context.default.fg-[state]
 
-@variant:
+@size:
 : large
 
 height:
@@ -107,8 +173,8 @@ width:
 _fill:_
 : color.context.default.fg-[state]
 
-@variant:
-: medium
+@size:
+: small
 
 height:
 : size.icon.glyph.xsmall
@@ -119,7 +185,7 @@ width:
 _fill:_
 : color.context.default.fg-[state]
 
-### 6. End Icon
+### 6. Icon End
 
 height:
 : size.icon.glyph.[size]
@@ -130,7 +196,7 @@ width:
 fill:
 : color.context.default.fg-[state]
 
-### 7. Indicator
+### 7. Line
 
 @state:
 : idle, hover, press
@@ -150,9 +216,32 @@ _height:_
 fill:
 : color.context.default.cue-slight
 
+### 8. Indicator
+
+@style:
+: fancy
+
+fill:
+: color.context.default.bg-main
+
+borderColor:
+: color.context.default.border-subtle
+
+borderWidthLeft:
+: borderWidth.tab.main
+
+borderWidthRight:
+: borderWidth.tab.main
+
+borderRadiusTopLeft:
+: borderRadius.tab.[size]
+
+borderRadiusTopRight:
+: borderRadius.tab.[size]
+
 </CxSpec>
 
-## Tab Bar
+## Nav Tabs
 
 Specifications for tab container elements including measurements, colors, layout constraints, and organizational styling attributes. These values define the structural properties and navigation framework for tab bar variants with content organization capabilities.
 
@@ -160,10 +249,10 @@ Specifications for tab container elements including measurements, colors, layout
 
 <CxSpec>
 
-### 1. Tab Bar
+### 1. Nav Tabs, items
 
 @type:
-: bottom, fancy
+: top
 
 borderColor:
 : color.context.default.border-subtle
@@ -171,13 +260,28 @@ borderColor:
 borderWidthBottom:
 : borderWidth.tab.main
 
+itemSpacing:
+: space.context.medium
+
 @type:
-: top
+: bottom
 
 _borderColor:_
 : color.context.default.border-subtle
 
 borderWidthTop:
+: borderWidth.tab.main
+
+_itemSpacing:_
+: space.context.medium
+
+@type:
+: fancy
+
+_borderColor:_
+: color.context.default.border-subtle
+
+_borderWidthBottom:_
 : borderWidth.tab.main
 
 </CxSpec>

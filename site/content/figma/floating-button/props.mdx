@@ -1,6 +1,6 @@
 Configurable properties that control the appearance, behavior, and functionality of floating button components for elevated action presentation and persistent user access.
 
-## Floating Buttons
+## Floating Button
 
 Properties that define the visual state and interactive behavior of elevated button elements.
 
@@ -16,17 +16,12 @@ Controls the visual style and semantic meaning of the floating button based on i
 - alternate
 - primary
 - secondary
-- neutral
-- danger
-- success
-- warning
-- info
 - black
 - white
 
 ### size: variant
 
-Controls the dimensional scale and proportional relationships of the floating button component.
+Controls the dimensional scale and proportional relationships of the floating button component while maintaining consistent elevation appearance.
 
 - large
 - **medium**
@@ -34,7 +29,7 @@ Controls the dimensional scale and proportional relationships of the floating bu
 
 ### state: variant
 
-Controls the interactive state and visual feedback of the floating button based on user interaction.
+Controls the interactive state and visual feedback of the floating button based on user interaction, including elevation changes and shadow adjustments.
 
 - **idle**
 - hover
@@ -45,38 +40,38 @@ Controls the interactive state and visual feedback of the floating button based 
 
 Controls the visibility of an icon element positioned before the button label.
 
-- true
-- **false**
+- **true**
+- false
 
 ### icon-start-instance: instance-swap
 
 @has-icon-start:
 : true
 
-Specifies which icon component to display when icon-start property is enabled.
+Specifies which icon component to display when has-icon-start property is enabled.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
-### badge: boolean
+### has-badge: boolean
 
-Controls the visibility of a badge element for displaying counts or notifications.
+Controls the visibility of a badge element positioned after the button label for displaying counts or notifications.
 
-- true
-- **false**
+- **true**
+- false
 
 ### is-dropdown: boolean
 
 Controls the visibility of a dropdown indicator that signals additional actions or options.
 
-- true
-- **false**
+- **true**
+- false
 
 ### has-icon-end: boolean
 
 Controls the visibility of an icon element positioned after the button label.
 
-- true
-- **false**
+- **true**
+- false
 
 ### icon-end-instance: instance-swap
 
@@ -85,6 +80,12 @@ Controls the visibility of an icon element positioned after the button label.
 
 Specifies which icon component to display when has-icon-end property is enabled.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
+
+### icon-instance: instance-swap
+
+Specifies which icon component to display in Floating Icon-Button, which has no label.
+
+- **Placeholder Icon**
 
 </CxProp>

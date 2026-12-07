@@ -22,7 +22,7 @@ Controls the visual state and interactive feedback of the day element based on d
 - range-middle
 - range-today
 - hover
-- hover-today
+- today-hover
 
 </CxProp>
 
@@ -74,9 +74,9 @@ Properties that define the visual state and interactive behavior of label elemen
 
 Controls the visual state and interactive feedback of the label element based on user interaction and selection status.
 
-- **idle**
+- **default**
+- selected
 - hover
-- active
 
 </CxProp>
 
@@ -127,8 +127,8 @@ Properties that define the time input structure and entry method of time selecti
 
 Controls the time input structure and entry method of the time row based on temporal specification requirements.
 
-- **text**
-- select
+- **text-input**
+- select-input
 
 </CxProp>
 
@@ -140,22 +140,22 @@ Properties that define the calendar template organization and layout configurati
 
 <CxProp>
 
-### type: variant
+### month: variant
 
 Controls the calendar template organization and week arrangement of the dates block based on month layout optimization requirements.
 
-- **basic**
+- **default**
 - jan-70
 - feb-70
-- march-70
+- mar-70
 - feb-71
 - months
 - years
 
 ### has-week-5: boolean
 
-@type:
-: basic
+@month:
+: default
 
 Controls the visibility of the 5th week row in months view.
 
@@ -164,8 +164,8 @@ Controls the visibility of the 5th week row in months view.
 
 ### has-week-6: boolean
 
-@type:
-: basic
+@month:
+: default
 
 Controls the visibility of the 6th week row in months view.
 

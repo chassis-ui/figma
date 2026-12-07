@@ -41,9 +41,12 @@ itemSpacing:
 ### 2. Mark Frame
 
 itemSpacing:
-: space.context.2xsmall
+: space.unit.4
 
 ### 3. Step Mark
+
+@state:
+: next, current, number
 
 height:
 : size.unit.24
@@ -53,6 +56,27 @@ width:
 
 fill:
 : color.progress.bg-[state]
+
+@state:
+: past
+
+_height:_
+: size.unit.24
+
+_width:_
+: size.unit.24
+
+_fill:_
+: color.progress.bg-[state]
+
+horizontalPadding:
+: space.unit.2
+
+verticalPadding:
+: space.unit.2
+
+borderRadius:
+: borderRadius.context.full
 
 ### 4. Icon
 
@@ -116,16 +140,16 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 @state:
 : current
 
 fill:
-: color.context.primary.fg-main
+: color.context.primary.base-color
 
 _typography:_
-: font.text.small.normal
+: font.ui.small.normal
 
 </CxSpec>
 
@@ -140,15 +164,15 @@ Individual step milestone elements that display specific completion states withi
 ### 1. Chip Progress Step
 
 itemSpacing:
-: space.progress.common.chip-main-gap
+: space.unit.0
 
 fill:
 : color.progress.bg-[state]
 
 borderRadius:
-: borderRadius.context.round-32
+: borderRadius.context.full
 
-### 2. Mark Frame
+### 2. Mark
 
 height:
 : size.unit.32
@@ -156,7 +180,7 @@ height:
 width:
 : size.unit.32
 
-### 3. Mark Icon
+### 3. Icon
 
 height:
 : size.icon.glyph.small
@@ -167,15 +191,15 @@ width:
 fill:
 : color.progress.fg-[state]
 
-### 4. Mark Number
+### 4. Number
 
 fill:
 : color.progress.fg-[state]
 
 typography:
-: font.text.large.strong
+: font.ui.large.strong
 
-### 5. Label Frame
+### 5. Label Asset
 
 paddingRight:
 : space.unit.16
@@ -186,13 +210,13 @@ fill:
 : color.progress.fg-[state]
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
 
 </CxSpec>
 
 ## Progress Flow
 
-Complete progress tracking systems that combine multiple step elements with precise dimensional and spacing specifications for consistent flow visualization.
+Complete progress tracking systems that combine multiple step elements with precise dimensional and spacing specifications for consistent overall progress visualization.
 
 <ExampleImage img="progress-flow-specs" />
 
@@ -204,13 +228,13 @@ Complete progress tracking systems that combine multiple step elements with prec
 : thumb
 
 itemSpacing:
-: space.context.zero
+: none
 
 @type:
 : chip
 
 itemSpacing:
-: space.context.2xsmall
+: space.unit.4
 
 ### 2. Past Line
 
@@ -238,7 +262,7 @@ fill:
 
 ## Loading Indicator
 
-Dynamic progress indication elements that display indeterminate loading states with precise dimensional and spacing specifications for consistent loading visualization.
+Dynamic progress indication elements that display indeterminate loading states with precise dimensional and animation specifications for consistent loading feedback.
 
 <ExampleImage img="loading-indicator-specs" />
 
@@ -246,11 +270,11 @@ Dynamic progress indication elements that display indeterminate loading states w
 
 ### 1. Loading Indicator
 
-@variant:
-: default
+@label:
+: external
 
 itemSpacing:
-: space.context.xsmall
+: space.unit.8
 
 ### 2. Label
 
@@ -261,7 +285,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.large.strong
+: font.ui.large.strong
 
 @label:
 : internal
@@ -270,18 +294,18 @@ fill:
 : color.context.primary.contrast-color
 
 _typography:_
-: font.text.large.strong
+: font.ui.large.strong
 
 ### 3. Progress Bar
 
 @label:
-: external (thin)
+: external
 
 minHeight:
 : size.unit.4
 
 @label:
-: external (tall)
+: internal
 
 minHeight:
 : size.unit.32

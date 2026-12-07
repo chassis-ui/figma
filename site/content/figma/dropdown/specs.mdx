@@ -4,7 +4,7 @@ Technical specifications and design system values that define the visual and str
 
 ## Dropdown Item
 
-Specifications for individual dropdown option elements including measurements, colors, typography, and interactive styling attributes. These values define the selectable item appearance.
+Specifications for individual dropdown option elements including measurements, colors, typography, and interactive styling attributes. These values define the core appearance and behavior properties for selectable dropdown item implementations.
 
 <ExampleImage img="dropdown-item-specs" />
 
@@ -16,13 +16,13 @@ Specifications for individual dropdown option elements including measurements, c
 : action
 
 verticalPadding:
-: space.context.xsmall
+: space.dropdown.padding-y
 
 horizontalPadding:
-: space.context.small
+: space.dropdown.padding-x
 
 itemSpacing:
-: space.context.small
+: space.dropdown.gap
 
 fill:
 : color.dropdown.bg-[state]
@@ -34,45 +34,36 @@ borderRadius:
 : header
 
 _verticalPadding:_
-: space.context.xsmall
+: space.dropdown.padding-y
 
 _horizontalPadding:_
-: space.context.small
+: space.dropdown.padding-x
 
 _itemSpacing:_
-: space.context.small
+: space.dropdown.gap
 
 fill:
 : color.dropdown.bg-header
-
-_borderRadius:_
-: borderRadius.dropdown.item
 
 @type:
 : separator
 
 _verticalPadding:_
-: space.context.xsmall
+: space.dropdown.padding-y
 
-_horizontalPadding:_
-: space.context.small
+horizontalPadding:
+: space.context.zero
 
 _itemSpacing:_
-: space.context.small
-
-fill:
-: color.dropdown.bg-header
-
-_borderRadius:_
-: borderRadius.dropdown.item
+: space.dropdown.gap
 
 ### 2. Icon
 
 height:
-: size.icon.glyph.medium
+: size.dropdown.icon
 
 width:
-: size.icon.glyph.medium
+: size.dropdown.icon
 
 fill:
 : color.dropdown.icon-[state]
@@ -88,10 +79,10 @@ typography:
 ### 4. Disclosure Icon
 
 height:
-: size.icon.glyph.xsmall
+: size.dropdown.disclosure
 
 width:
-: size.icon.glyph.xsmall
+: size.dropdown.disclosure
 
 fill:
 : color.dropdown.fg-[state]
@@ -102,7 +93,7 @@ fill:
 : color.dropdown.fg-header
 
 typography:
-: font.dropdown.header
+: font.dropdown.title
 
 ### 6. Separator Line
 
@@ -110,13 +101,13 @@ height:
 : size.asset.separator
 
 fill:
-: color.dropdown.separator
+: color.dropdown.border-subtle
 
 </CxSpec>
 
 ## Dropdown Menu
 
-Specifications for dropdown container elements including measurements, colors, layout properties, and organizational styling attributes. These values define the menu container appearance.
+Specifications for dropdown container elements including measurements, colors, layout properties, and organizational styling attributes. These values define the core appearance and structure properties for dropdown menu implementations.
 
 <ExampleImage img="dropdown-menu-specs" />
 
@@ -131,10 +122,10 @@ horizontalPadding:
 : space.context.2xsmall
 
 fill:
-: color.dropdown.bg-base
+: color.dropdown.bg-main
 
 borderColor:
-: color.dropdown.border-base
+: color.dropdown.border-main
 
 borderRadius:
 : borderRadius.dropdown.main
@@ -151,10 +142,10 @@ boxShadow:
 : searchable
 
 verticalPadding:
-: space.context.xsmall
+: space.dropdown.padding-y
 
 horizontalPadding:
-: space.context.xsmall
+: space.dropdown.padding-y
 
 ### 3. items
 
@@ -172,7 +163,7 @@ Specifications for dropdown trigger elements including measurements, colors, typ
 
 ### 1. dropdown
 
-An absolutely positioned dropdown container slot with auto-layout. Its position, constraints, and auto-layout alignment are not documented here and depend on the direction property.
+An absolutely positioned dropdown container slot with auto-layout. Its position, constraints, and auto-layout alignment are not documented here and depend on the orientation property.
 
 height:
 : size.unit.0

@@ -10,7 +10,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 
 ### Color
 
-Color tokens are listed for the idle state only. Other states (disabled, focus, error, success) follow the same token pattern with state-specific color values.
+Color tokens are listed for the idle variant only. Other state variants follow the same token pattern with state-specific color values.
 
 @state:
 : idle
@@ -31,12 +31,16 @@ Color tokens are listed for the idle state only. Other states (disabled, focus, 
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :shared: font.form-input.medium-label | :base: \{font.text.medium.strong\} |
-| :shared: font.form-input.medium-text | :base: \{font.text.medium.normal\} |
-| :shared: font.form-input.large-label | :base: \{font.text.large.strong\} |
-| :shared: font.form-input.large-text | :base: \{font.text.large.normal\} |
-| :shared: font.form-input.small-label | :base: \{font.text.small.strong\} |
-| :shared: font.form-input.small-text | :base: \{font.text.small.normal\} |
+| :shared: font.form-input.medium-label | :base: \{font.ui.medium.strong\} |
+| :shared: font.form-input.medium-text | :base: \{font.ui.medium.normal\} |
+| :shared: font.form-input.large-label | :base: \{font.ui.large.strong\} |
+| :shared: font.form-input.large-text | :base: \{font.ui.large.normal\} |
+| :shared: font.form-input.small-label | :base: \{font.ui.small.strong\} |
+| :shared: font.form-input.small-text | :base: \{font.ui.small.normal\} |
+| :semantic: font.assist.medium | :base: \{font.ui.medium.normal\} |
+| :semantic: font.assist.large | :base: \{font.ui.large.normal\} |
+| :semantic: font.assist.small | :base: \{font.ui.small.normal\} |
+| :base: font.ui.small.normal | :value: fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.small\}, fontSize: \{typography.fontSize.ui.small\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\} |
 </CxTable>
 
 ### Sizing
@@ -50,6 +54,7 @@ Color tokens are listed for the idle state only. Other states (disabled, focus, 
 | :shared: size.form-input.large-caret | :base: \{size.unit.24\} |
 | :shared: size.form-input.small-icon | :base: \{size.unit.16\} |
 | :shared: size.form-input.small-caret | :base: \{size.unit.16\} |
+| :shared: size.icon.glyph.small | :base: \{size.unit.20\} |
 </CxTable>
 
 ### Spacing
@@ -66,6 +71,7 @@ Color tokens are listed for the idle state only. Other states (disabled, focus, 
 | :shared: space.form-input.small-padding-y | :base: \{space.unit.6\} |
 | :shared: space.form-input.small-padding-x | :base: \{space.unit.8\} |
 | :shared: space.form-input.small-gap | :base: \{space.unit.8\} |
+| :semantic: space.context.xsmall | :base: \{size.unit.8\} |
 </CxTable>
 
 ### Border Width
@@ -81,9 +87,9 @@ Color tokens are listed for the idle state only. Other states (disabled, focus, 
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :shared: borderRadius.form-input.medium | :semantic: \{borderRadius.context.medium\} |
-| :granular: borderRadius.form-input.large | :semantic: \{borderRadius.context.medium\} |
-| :granular: borderRadius.form-input.small | :semantic: \{borderRadius.context.medium\} |
+| :shared: borderRadius.form-input.medium | :semantic: \{borderRadius.base.form-input.medium\} |
+| :shared: borderRadius.form-input.large | :semantic: \{borderRadius.base.form-input.large\} |
+| :shared: borderRadius.form-input.small | :semantic: \{borderRadius.base.form-input.small\} |
 </CxTable>
 
 ### Asset

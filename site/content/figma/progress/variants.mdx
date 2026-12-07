@@ -8,9 +8,13 @@ Linear progress indication elements that display completion percentage or task a
 
 Progress segmentation configurations that determine the visual division and completion tracking approach within progress bar interfaces. These variants control the step organization to match different task complexity and completion measurement requirements.
 
+<Callout>
+Segmentation variants are implemented as separate Figma components within this file to optimize compatibility. Each component has the same props.
+</Callout>
+
 <CxVariant img="progress-bar-segmentation-10-segments">
 
-#### Base 10 Segments
+#### 10 Segments
 
 Standard ten-segment progress division providing detailed completion tracking for complex tasks. Use for percentage-based progress indication, detailed task tracking, five-step processes with intermediate milestones, or when providing granular progress feedback for extended workflows.
 
@@ -18,7 +22,7 @@ Standard ten-segment progress division providing detailed completion tracking fo
 
 <CxVariant img="progress-bar-segmentation-12-segments">
 
-#### Base 12 Segments
+#### 12 Segments
 
 Enhanced twelve-segment progress division providing flexible completion tracking for varied task structures. Use for three-step, four-step, or six-step processes with clear segment boundaries, quarterly progress tracking, or when providing divisible progress indication for structured workflows.
 
@@ -44,6 +48,10 @@ Individual step elements that display specific milestones within multi-step prog
 
 Visual presentation modes that affect the step's appearance and interaction style within progress sequences. These variants determine the visual treatment and emphasis approach for different design contexts and step importance requirements.
 
+<Callout>
+Type variants are implemented as separate Figma components within this file to optimize compatibility and performance. Each component has the same props.
+</Callout>
+
 <CxVariant img="progress-step-type-thumb">
 
 #### Thumb
@@ -63,6 +71,10 @@ Chip-based step styling with enhanced visual presence and label accommodation. U
 ### State Variants
 
 Step completion states that affect the visual appearance and interaction capabilities of progress step elements. These variants communicate the step's completion status and availability within the overall progress sequence.
+
+<Callout>
+Type variants are implemented as separate Figma components within this file to optimize compatibility and performance. Each component has the same state variants.
+</Callout>
 
 <CxVariant img="progress-step-state-next">
 
@@ -96,6 +108,10 @@ Complete progress indication systems that combine multiple step elements to disp
 
 Visual presentation modes that affect the progress status appearance and step styling within complete progress tracking interfaces. These variants determine the visual treatment and step emphasis approach for different design contexts and progress complexity requirements.
 
+<Callout>
+Type variants are implemented as separate Figma components within this file to optimize compatibility and performance. Each component has the same variants and props.
+</Callout>
+
 <CxVariant img="progress-flow-type-thumb">
 
 #### Thumb
@@ -115,6 +131,10 @@ Chip-based step styling with enhanced visual presence and detailed step informat
 ### Size Variants
 
 Dimensional configurations that determine the overall scale and proportional relationships of progress status elements. These variants control the component sizing to match different screen contexts and interface density requirements.
+
+<Callout>
+Size variants are implemented as separate Figma components within this file to optimize compatibility and performance. Each component has the same variants and props.
+</Callout>
 
 <CxVariant img="progress-flow-size-large">
 

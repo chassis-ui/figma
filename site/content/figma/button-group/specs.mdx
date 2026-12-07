@@ -56,7 +56,7 @@ typography:
 : idle, hover, press
 
 opacity:
-: opacity.base.solid
+: opacity.level.solid
 
 @state:
 : disabled
@@ -86,7 +86,7 @@ width:
 fill:
 : color.button.[context].fg-[state]
 
-### 8. Solid Icon-Button
+### 8. Icon-Button Group Item
 
 verticalPadding:
 : space.button.[size]-padding-y
@@ -113,13 +113,13 @@ Specifications for the container element that groups collections of related butt
 ### 1. Button Group
 
 itemSpacing:
-: space.base.1
+: space.unit.1
 
 fill:
-: color.button.default.border-idle
+: color.button.[context].border-idle
 
 borderColor:
-: color.button.default.border-idle
+: color.button.[context].border-idle
 
 borderRadius:
 : borderRadius.button.medium
@@ -137,10 +137,10 @@ Specifications for the specialized quantity control grouping with increment and 
 
 <CxSpec>
 
-### 1. Component
+### 1. Cart Button Group
 
 itemSpacing:
-: space.base.1
+: space.unit.1
 
 fill:
 : color.button.primary.bg-idle
@@ -157,13 +157,10 @@ borderWidth:
 ### 2. Count Frame
 
 height:
-: size.button.medium-main
+: size.button.[size]-main
 
 width:
-: size.button.medium-main
-
-fill:
-: color.button.primary.bg-idle
+: size.button.[size]-main
 
 ### 3. Count Text
 
@@ -174,7 +171,7 @@ fill:
 : color.button.primary.fg-idle
 
 typography:
-: font.text.large.strong
+: font.ui.large.strong
 
 @size:
 : large
@@ -183,7 +180,7 @@ _fill:_
 : color.button.primary.fg-idle
 
 typography:
-: font.text.xlarge.strong
+: font.ui.xlarge.strong
 
 @size:
 : small
@@ -192,6 +189,6 @@ _fill:_
 : color.button.primary.fg-idle
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
 
 </CxSpec>

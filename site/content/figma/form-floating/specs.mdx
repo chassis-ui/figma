@@ -47,7 +47,7 @@ borderWidthBottom:
 verticalPadding:
 : space.unit.10
 
-### 3. Icon
+### 3. Input Icon
 
 height:
 : size.form-input.medium-icon
@@ -60,22 +60,19 @@ fill:
 
 ### 4. Content Frame
 
-@active:
-: true
-
-verticalPadding:
-: space.unit.0
+itemSpacing:
+: space.unit.n2
 
 @active:
 : false
 
 verticalPadding:
-: space.unit.8
+: space.context.xsmall
 
 ### 5. Input Text
 
 fill:
-: color.form-input.idle.fg-[active|inactive]
+: color.form-input.[state].fg-[active|inactive]
 
 typography:
 : font.form-input.floating-text
@@ -88,7 +85,7 @@ fill:
 typography:
 : font.form-input.floating-label
 
-### 7. Assist Frame
+### 7. Help Frame
 
 verticalPadding:
 : space.unit.8
@@ -96,15 +93,15 @@ verticalPadding:
 itemSpacing:
 : space.unit.8
 
-### 8. Assist Text
+### 8. Help Text
 
 fill:
-: color.form-input.idle.help
+: color.form-input.[state].help
 
 typography:
 : font.assist.medium
 
-### 9. Assist Icon
+### 9. Help Icon
 
 height:
 : size.form-input.medium-icon
@@ -113,7 +110,7 @@ width:
 : size.form-input.medium-icon
 
 fill:
-: color.form-input.default.[state].help
+: color.form-input.[state].help
 
 ### 10. Caret Frame
 
@@ -129,13 +126,35 @@ width:
 : size.form-input.medium-caret
 
 fill:
-: color.form-input.default.[state].caret
+: color.form-input.[state].caret
+
+### 12. Calendar Frame
+
+@type:
+: date
+
+verticalPadding:
+: space.unit.10
+
+### 13. Calendar Icon
+
+@type:
+: date
+
+height:
+: size.form-input.medium-icon
+
+width:
+: size.form-input.medium-icon
+
+fill:
+: color.form-input.[state].fg-active
 
 </CxSpec>
 
 ## Form Field
 
-Specifications for composite field elements including labels, help text, and form input combinations. These values define the structural and informational properties for each field variant.
+Specifications for complete form field layouts including spacing relationships and component composition guidelines. These specifications ensure proper alignment and hierarchy across different form field configurations.
 
 <ExampleImage img="form-field-specs" />
 
@@ -152,12 +171,12 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.strong
+: font.form-input.floating-text
 
-### 3. Help Frame
+### 3. Field Help
 
 itemSpacing:
-: space.context.xsmall
+: space.unit.8
 
 ### 4. Help Icon
 
@@ -176,6 +195,6 @@ fill:
 : color.form-input.[state].help
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 </CxSpec>

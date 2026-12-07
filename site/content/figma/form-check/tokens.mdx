@@ -10,6 +10,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 
 ### Color
 
+Color tokens are listed for the idle variant only. Other state variants follow the same token pattern with state-specific color values.
+
 @state:
 : idle
 
@@ -29,9 +31,9 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :shared: font.form-input.floating-label | :base: \{font.text.xsmall.normal\} |
-| :shared: font.form-input.floating-text | :base: \{font.text.medium.normal\} |
-| :semantic: font.assist.medium | :base: \{font.text.medium.normal\} |
+| :base: font.ui.large.normal | :value: fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.large\}, fontSize: \{typography.fontSize.ui.large\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\} |
+| :base: font.ui.medium.normal | :value: fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.medium\}, fontSize: \{typography.fontSize.ui.medium\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\} |
+| :base: font.ui.small.normal | :value: fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.small\}, fontSize: \{typography.fontSize.ui.small\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\} |
 </CxTable>
 
 ### Sizing
@@ -39,12 +41,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :shared: size.icon.glyph.small | :base: \{size.unit.20\} |
+| :shared: size.icon.glyph.large | :base: \{size.unit.28\} |
 | :shared: size.icon.glyph.medium | :base: \{size.unit.24\} |
+| :shared: size.icon.glyph.small | :base: \{size.unit.20\} |
 | :shared: size.icon.glyph.xsmall | :base: \{size.unit.16\} |
-| :shared: size.form-input.medium-icon | :base: \{size.unit.20\} |
-| :shared: size.form-input.small-icon | :base: \{size.unit.16\} |
-| :shared: size.form-input.large-icon | :base: \{size.unit.24\} |
 </CxTable>
 
 ### Spacing
@@ -55,7 +55,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :shared: space.form-input.medium-gap | :base: \{space.unit.12\} |
 | :shared: space.form-input.large-gap | :base: \{space.unit.16\} |
 | :shared: space.form-input.small-gap | :base: \{space.unit.8\} |
+| :base: space.unit.2 | :base: \{dimension.base.2\} |
+| :base: space.unit.4 | :base: \{dimension.base.4\} |
 | :base: space.unit.8 | :base: \{dimension.base.8\} |
+| :base: space.unit.12 | :base: \{dimension.base.12\} |
 </CxTable>
 
 ### Border Width
@@ -71,7 +74,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: borderRadius.context.xsmall | :base: \{dimension.base.2\} |
+| :semantic: borderRadius.context.small | :base: \{borderRadius.base.context.small\} |
+| :semantic: borderRadius.context.full | :base: \{borderRadius.base.context.full\} |
 </CxTable>
 
 ### Asset

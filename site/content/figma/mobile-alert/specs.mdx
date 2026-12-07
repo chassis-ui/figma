@@ -1,10 +1,10 @@
-Technical specifications and design system values that define the visual and structural properties of mobile alert components. These specifications ensure consistent implementation across design tools and development environments.
+Technical specifications and design system values that define the visual and structural properties of mobile alert components. These specifications ensure consistent implementation across design tools and development environments for mobile-specific messaging and user confirmation interfaces.
 
 <SpecsLegend />
 
-## Mobile Alert Dialog
+## Mobile Alert Window
 
-Specifications for the mobile alert window container and its internal elements including layout structure, colors, typography, and sizing attributes that define the appearance and content arrangement of alert notifications on mobile devices.
+Specifications for mobile-optimized modal dialog elements including measurements, colors, typography, and styling attributes. These values define the core appearance and behavior properties for each mobile alert window variant requiring immediate user attention and response within mobile applications.
 
 <ExampleImage img="mobile-alert-window-specs" />
 
@@ -49,7 +49,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.xsmall.normal
+: font.ui.medium.mass
 
 ### 5. Error Code
 
@@ -57,7 +57,7 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.xsmall.normal
+: font.ui.xsmall.normal
 
 ### 6. Alert Body
 
@@ -65,7 +65,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
 ### 7. Actions Frame
 
@@ -76,7 +76,7 @@ itemSpacing:
 
 ## Mobile Alert Screen
 
-Specifications for the full-screen mobile alert backdrop that overlays the current screen content when displaying an alert notification to users.
+Specifications for mobile-optimized full-screen overlay elements including measurements, colors, typography, and styling attributes. These values define the comprehensive appearance and behavior properties for each mobile alert screen variant with extensive messaging capabilities designed for mobile environments.
 
 <ExampleImage img="mobile-alert-screen-specs" />
 
@@ -91,6 +91,6 @@ horizontalPadding:
 : space.context.3xlarge
 
 fill:
-: color.context.default.dim-main
+: color.context.black.dim-main
 
 </CxSpec>

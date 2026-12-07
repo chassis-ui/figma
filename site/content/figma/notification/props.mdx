@@ -1,8 +1,12 @@
-Configurable properties that control the appearance, behavior, and functionality of notification components for informational messaging and user feedback interfaces.
+Configurable properties that control the appearance, behavior, and functionality of notification components for messaging and communication interfaces.
 
 ## Notifications
 
-Properties that define the visual style and interactive behavior of standard notification elements.
+Properties that define the visual state and interactive behavior of basic notification elements with essential messaging capabilities.
+
+<Callout>
+Type variants are implemented as separate Figma components within this file to optimize performance. Each component has the same style and context variants.
+</Callout>
 
 <ExampleImage img="notification-props" />
 
@@ -10,7 +14,7 @@ Properties that define the visual style and interactive behavior of standard not
 
 ### context: variant
 
-Controls the visual style and semantic meaning of the notification based on message type and urgency level.
+Controls the visual style and semantic meaning of the notification based on message type, urgency, and intended purpose.
 
 - **default**
 - alternate
@@ -26,21 +30,21 @@ Controls the visual style and semantic meaning of the notification based on mess
 
 ### style: variant
 
-Controls the visual treatment and background presentation of the notification element.
+Controls the background treatment and visual prominence of the notification component.
 
 - **basic**
 - solid
 
-### dismissible: boolean
+### is-dismissible: boolean
 
-Controls the visibility of a dismiss action that allows users to close the notification.
+Controls the visibility of a dismiss action that allows users to permanently remove the notification.
 
 - **true**
 - false
 
 ### has-icon: boolean
 
-Controls the visibility of an icon element that provides visual context for the notification message.
+Controls the visibility of an icon element positioned at the start of the notification content area.
 
 - **true**
 - false
@@ -52,14 +56,14 @@ Controls the visibility of an icon element that provides visual context for the 
 
 Specifies which icon component to display when has-icon property is enabled.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 ### has-slot: boolean
 
 @type:
 : rich
 
-Controls the visibility of a custom content slot for additional elements within the notification.
+Controls the visibility of a custom content slot for additional elements or media within the notification.
 
 - true
 - **false**
@@ -73,7 +77,7 @@ Allows to freely add and arrange content directly inside a notification without 
 
 ### has-actions: boolean
 
-Controls the visibility of action elements that provide interactive response options within the notification.
+Controls the visibility of action elements that provide interactive options for users to respond to the notification.
 
 - **true**
 - false
@@ -90,12 +94,12 @@ Controls the visibility of a secondary action element when multiple response opt
 
 ### has-3rd-action: boolean
 
-@has-actions:
-: true
+@type:
+: rich
 
 Controls the visibility of a tertiary action element for complex notification scenarios requiring multiple user options.
 
-- true
-- **false**
+- **true**
+- false
 
 </CxProp>

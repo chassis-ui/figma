@@ -1,8 +1,8 @@
-Configurable properties that control the appearance, behavior, and functionality of story components for sequential content browsing interfaces.
+Configurable properties that control the appearance, behavior, and functionality of story components for content presentation and interactive story experiences.
 
 ## Story Button
 
-Properties that define the visual type, state, and icon of individual story indicator buttons.
+Properties that define the visual state and interactive behavior of story button elements that provide access to story content through compact presentation formats.
 
 <ExampleImage img="story-button-props" />
 
@@ -10,55 +10,55 @@ Properties that define the visual type, state, and icon of individual story indi
 
 ### type: variant
 
-Controls the visual presentation format of the story button, determining whether an avatar or icon is displayed as the primary visual element.
+Controls the visual presentation format and content display approach of the story button, determining whether avatar-based or icon-based presentation is used for story identification.
 
 - **avatar**
 - icon
 
-### is-unread: variant
+### unread: variant
 
-Controls the read status and visual treatment of the story button based on content consumption state.
+Controls the viewing status and visual emphasis of the story button based on user interaction history, determining whether unread or read styling is applied.
 
 - **true**
 - false
 
-### icon: instance-swap
+### icon-instance: instance-swap
 
 @type:
 : icon
 
-Specifies which icon component to display within the story button visual element.
+Specifies which icon component to display when providing functional story identification and branded content representation within the story button.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 </CxProp>
 
 ## Story Card
 
-Properties that define the read state and visual icon of story card elements.
+Properties that define the visual state and content organization of story card elements that present story content within structured visual boundaries through expanded formats.
 
 <ExampleImage img="story-card-props" />
 
 <CxProp>
 
-### is-unread: variant
+### unread: variant
 
-Controls the read status and visual treatment of the story card based on content consumption state.
+Controls the viewing status and visual emphasis of the story card based on user interaction history, determining whether unread or read styling is applied.
 
 - **true**
 - false
 
-### icon: instance-swap
+### icon-instance: instance-swap
 
-Specifies which icon component to display within the story card visual element.
+Specifies which icon component to display when providing story identification and content representation within the expanded story card layout.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 </CxProp>
 
 ## Story Carousel
 
-Properties that define the layout type of story carousel container elements.
+Properties that define the visual state and content organization of story carousel elements that present collections of story content through horizontal navigation patterns.
 
 <ExampleImage img="story-carousel-props" />
 
@@ -66,9 +66,20 @@ Properties that define the layout type of story carousel container elements.
 
 ### type: variant
 
-Controls the display format and content presentation approach of the story carousel, determining whether button or card style story indicators are used.
+Controls the story presentation format and layout approach within carousel contexts, determining whether circular button-based or rectangular card-based story display is used for collection browsing.
 
 - **button**
 - card
+
+### has-separator: boolean
+
+Controls the visibility of the separator line at the bottom of the story carousel.
+
+- **true**
+- false
+
+### items: slot
+
+Allows to freely add and arrange stories directly inside the story carousel without detaching it.
 
 </CxProp>

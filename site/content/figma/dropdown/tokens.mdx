@@ -19,17 +19,17 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: color.dropdown.bg-hover | :semantic: \{color.context.default.bg-highlight\} |
 | :granular: color.dropdown.fg-hover | :semantic: \{color.context.default.fg-highlight\} |
 | :granular: color.dropdown.icon-hover | :semantic: \{color.context.default.fg-highlight\} |
-| :granular: color.dropdown.bg-active | :semantic: \{color.context.primary.bg-solid\} |
-| :granular: color.dropdown.fg-active | :semantic: \{color.context.primary.fg-solid\} |
-| :granular: color.dropdown.icon-active | :semantic: \{color.context.primary.fg-solid\} |
+| :granular: color.dropdown.bg-active | :semantic: \{color.context.default.bg-active\} |
+| :granular: color.dropdown.fg-active | :semantic: \{color.context.default.fg-active\} |
+| :granular: color.dropdown.icon-active | :semantic: \{color.context.default.fg-active\} |
 | :granular: color.dropdown.bg-disabled | :semantic: \{color.context.default.transparent-color\} |
 | :granular: color.dropdown.fg-disabled | :semantic: \{color.context.default.fg-slight\} |
 | :granular: color.dropdown.icon-disabled | :semantic: \{color.context.default.icon-slight\} |
 | :granular: color.dropdown.bg-header | :semantic: \{color.context.default.transparent-color\} |
 | :granular: color.dropdown.fg-header | :semantic: \{color.context.default.fg-subtle\} |
-| :granular: color.dropdown.separator | :semantic: \{color.context.default.border-subtle\} |
-| :granular: color.dropdown.bg-base | :semantic: \{color.context.default.bg-main\} |
-| :granular: color.dropdown.border-base | :semantic: \{color.context.default.transparent-color\} |
+| :granular: color.dropdown.border-subtle | :semantic: \{color.context.default.border-subtle\} |
+| :granular: color.dropdown.bg-main | :semantic: \{color.context.default.bg-main\} |
+| :granular: color.dropdown.border-main | :semantic: \{color.context.default.transparent-color\} |
 </CxTable>
 
 ### Typography
@@ -37,8 +37,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.dropdown-menu.title | :base: \{font.text.small.strong\} |
-| :granular: font.dropdown-menu.item | :base: \{font.text.medium.normal\} |
+| :granular: font.dropdown.title | :base: \{font.ui.small.strong\} |
+| :granular: font.dropdown.item | :base: \{font.ui.medium.normal\} |
 </CxTable>
 
 ### Sizing
@@ -46,8 +46,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :shared: size.icon.glyph.medium | :base: \{size.unit.24\} |
-| :shared: size.icon.glyph.xsmall | :base: \{size.unit.16\} |
+| :granular: size.dropdown.icon | :shared: \{size.icon.glyph.small\} |
+| :granular: size.dropdown.disclosure | :base: \{size.unit.16\} |
 | :shared: size.asset.separator | :base: \{size.unit.1\} |
 </CxTable>
 
@@ -56,8 +56,9 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: space.context.small | :base: \{size.unit.12\} |
-| :semantic: space.context.xsmall | :base: \{size.unit.8\} |
+| :granular: space.dropdown.padding-y | :base: \{space.unit.6\} |
+| :granular: space.dropdown.padding-x | :base: \{space.unit.12\} |
+| :granular: space.dropdown.gap | :base: \{space.unit.12\} |
 | :semantic: space.context.2xsmall | :base: \{size.unit.4\} |
 | :semantic: space.context.zero | :base: \{size.unit.0\} |
 </CxTable>
@@ -75,8 +76,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderRadius.dropdown.main | :semantic: \{borderRadius.context.medium\} |
-| :granular: borderRadius.dropdown.item | :semantic: \{borderRadius.context.small\} |
+| :granular: borderRadius.dropdown.main | :semantic: \{borderRadius.base.dropdown.main\} |
+| :granular: borderRadius.dropdown.item | :semantic: \{borderRadius.base.dropdown.item\} |
 </CxTable>
 
 ### Box Shadow
@@ -84,7 +85,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: shadow.dropdown.main | :base: \{shadow.elevation.default.40\} |
+| :granular: shadow.dropdown.main | :base: \{shadow.context.medium\} |
 </CxTable>
 
 </CxToken>

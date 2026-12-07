@@ -6,6 +6,10 @@ Technical specifications and design system values that define the visual and str
 
 Specifications for badge elements including measurements, colors, typography, and styling attributes. These values define the core appearance and informational display properties for each badge variant.
 
+<Callout>
+Outline badges of the default and alternate contexts take the color of their border, icon and label from color.context.[context].fg-main, not from icon-main.
+</Callout>
+
 <ExampleImage img="badge-specs" />
 
 <CxSpec>
@@ -34,7 +38,7 @@ fill:
 : color.context.[context].bg-solid
 
 borderColor:
-: color.context.[context].bg-transparent
+: color.context.[context].transparent-color
 
 borderRadius:
 : borderRadius.badge.[size]
@@ -64,7 +68,7 @@ fill:
 : color.context.[context].bg-even
 
 _borderColor:_
-: color.context.[context].bg-transparent
+: color.context.[context].transparent-color
 
 _borderRadius:_
 : borderRadius.badge.[size]
@@ -91,10 +95,10 @@ _gap:_
 : space.badge.[size]-gap
 
 fill:
-: color.context.[context].bg-transparent
+: none
 
 borderColor:
-: color.context.[context].base-color
+: color.context.[context].icon-main
 
 _borderRadius:_
 : borderRadius.badge.[size]
@@ -138,7 +142,7 @@ _width:_
 : size.badge.[size]-icon
 
 fill:
-: color.context.[context].base-color
+: color.context.[context].icon-main
 
 ### 3. Label Frame
 
@@ -171,7 +175,7 @@ _typography:_
 : outline
 
 fill:
-: color.context.[context].base-color
+: color.context.[context].icon-main
 
 _typography:_
 : font.badge.[size]

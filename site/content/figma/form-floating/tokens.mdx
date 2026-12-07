@@ -10,6 +10,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 
 ### Color
 
+Color tokens are listed for the idle variant only. Other state variants follow the same token pattern with state-specific color values.
+
 @state:
 : idle
 
@@ -29,9 +31,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.form-input.floating-label | :base: \{font.text.xsmall.normal\} |
-| :granular: font.form-input.floating-text | :base: \{font.text.medium.normal\} |
-| :semantic: font.assist.medium | :base: \{font.text.medium.normal\} |
+| :granular: font.form-input.floating-label | :base: \{font.ui.xsmall.normal\} |
+| :granular: font.form-input.floating-text | :base: \{font.ui.medium.normal\} |
+| :semantic: font.assist.medium | :base: \{font.ui.medium.normal\} |
+| :base: font.ui.small.normal | :value: fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.small\}, fontSize: \{typography.fontSize.ui.small\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\} |
 </CxTable>
 
 ### Sizing
@@ -41,6 +44,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | --- | --- |
 | :shared: size.form-input.medium-icon | :base: \{size.unit.20\} |
 | :shared: size.form-input.medium-caret | :base: \{size.unit.20\} |
+| :shared: size.icon.glyph.small | :base: \{size.unit.20\} |
 </CxTable>
 
 ### Spacing
@@ -51,6 +55,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :shared: space.form-input.medium-padding-y | :base: \{space.unit.8\} |
 | :shared: space.form-input.medium-padding-x | :base: \{space.unit.12\} |
 | :shared: space.form-input.medium-gap | :base: \{space.unit.12\} |
+| :semantic: space.context.xsmall | :base: \{size.unit.8\} |
 </CxTable>
 
 ### Border Width
@@ -58,7 +63,6 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderWidth.form-input.floating | :semantic: \{borderWidth.context.xlarge\} |
 | :granular: borderWidth.form-input.active | :semantic: \{borderWidth.context.xlarge\} |
 | :granular: borderWidth.form-input.inactive | :semantic: \{borderWidth.context.medium\} |
 </CxTable>
@@ -68,8 +72,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderRadius.form-input.floating-blunt | :base: \{borderRadius.base.form-input.floating-blunt\} |
-| :granular: borderRadius.form-input.floating-sharp | :base: \{borderRadius.base.form-input.floating-sharp\} |
+| :granular: borderRadius.form-input.floating-blunt | :semantic: \{borderRadius.base.form-input.floating-blunt\} |
+| :granular: borderRadius.form-input.floating-sharp | :semantic: \{borderRadius.base.form-input.floating-sharp\} |
 </CxTable>
 
 ### Asset

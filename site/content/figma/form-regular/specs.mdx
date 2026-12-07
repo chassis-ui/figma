@@ -2,7 +2,7 @@ Technical specifications and design system values that define the visual and str
 
 <SpecsLegend />
 
-## Form Input Component
+## Form Input
 
 Specifications for individual input elements including measurements, colors, typography, and styling attributes. These values define the core appearance and behavior properties for each input variant.
 
@@ -33,7 +33,7 @@ borderRadius:
 borderWidth:
 : borderWidth.form-input.regular
 
-### 2. Icon
+### 2. Input Icon
 
 height:
 : size.form-input.[size]-icon
@@ -42,7 +42,7 @@ width:
 : size.form-input.[size]-icon
 
 fill:
-: color.form-input.[state].fg-active
+: color.form-input.[state].fg-[active|inactive]
 
 ### 3. Input Text
 
@@ -57,7 +57,7 @@ typography:
 itemSpacing:
 : space.unit.8
 
-### 5. Help Icon
+### 5. Help Text
 
 fill:
 : color.form-input.[state].help
@@ -76,7 +76,7 @@ width:
 fill:
 : color.form-input.[state].help
 
-### 7. Caret
+### 7. Caret Icon
 
 height:
 : size.form-input.[size]-caret
@@ -87,9 +87,23 @@ width:
 fill:
 : color.form-input.[state].caret
 
+### 8. Calendar Icon
+
+@type:
+: date
+
+height:
+: size.form-input.[size]-icon
+
+width:
+: size.form-input.[size]-icon
+
+fill:
+: color.form-input.[state].fg-active
+
 </CxSpec>
 
-## Form Field Component
+## Form Field
 
 Specifications for complete form field layouts including spacing relationships and component composition guidelines. These specifications ensure proper alignment and hierarchy across different form field configurations.
 
@@ -102,18 +116,18 @@ Specifications for complete form field layouts including spacing relationships a
 itemSpacing:
 : space.context.xsmall
 
-### 2. Field Label Text
+### 2. Label Text
 
 fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.strong
+: font.form-input.medium-label
 
-### 3. Help Frame
+### 3. Field Help
 
 itemSpacing:
-: space.context.xsmall
+: space.unit.8
 
 ### 4. Help Icon
 
@@ -132,6 +146,6 @@ fill:
 : color.form-input.[state].help
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 </CxSpec>

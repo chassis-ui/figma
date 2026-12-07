@@ -12,8 +12,8 @@ Properties that define the visual state and navigation structure of breadcrumb e
 
 Controls the visual presentation method and separator styling of the breadcrumb navigation, determining whether text-based or icon-based separators are used for path hierarchy.
 
-- **text-separator**
-- icon-separator
+- **text**
+- icon
 
 ### flush: variant
 
@@ -25,18 +25,20 @@ Controls the spacing configuration of the breadcrumb navigation, determining whe
 ### separator-text: text
 
 @type:
-: text-separator
+: text
 
 Specifies the text content used as separators between navigation elements when using text-based separator presentation for hierarchical path display.
+
+- **/**
 
 ### separator-icon: instance-swap
 
 @type:
-: icon-separator
+: icon
 
 Specifies which icon component to display as separators between navigation elements when using icon-based separator presentation for enhanced visual hierarchy.
 
-- **Icon Placeholder**
+- **chevron-right-outline**
 
 ### has-home-icon: boolean
 
@@ -87,9 +89,9 @@ Properties that define the visual state and navigation structure of breadcrumb e
 
 Controls the interaction pattern and navigation approach of the mobile breadcrumb, determining whether simplified text display, icon-based navigation, or parent-focused back button functionality is used.
 
-- **text-separator**
-- icon-separator
-- parent-button
+- **text**
+- icon
+- parent
 
 ### flush: variant
 
@@ -101,23 +103,25 @@ Controls the spacing configuration of the mobile breadcrumb navigation, determin
 ### separator-text: text
 
 @type:
-: text-separator
+: text
 
 Specifies the text content used as separators between navigation elements when using text-based presentation for mobile hierarchical path display.
+
+- **/**
 
 ### separator-icon: instance-swap
 
 @type:
-: icon-separator
+: icon
 
 Specifies which icon component to display as separators between navigation elements when using icon-based presentation for mobile navigation hierarchy.
 
-- **Icon Placeholder**
+- **chevron-right-outline**
 
 ### has-levels: boolean
 
 @type:
-: text-separator, icon-separator
+: text, icon
 
 Controls the visibility of an ellipsis icon that indicates additional navigation levels are available, providing visual cue for expandable path information in space-constrained mobile interfaces.
 

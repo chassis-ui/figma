@@ -13,10 +13,12 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
+| :semantic: color.context.default.bg-main | :base: \{color.base.context.light.default.bg-main\} |
+| :semantic: color.context.default.transparent-color | :base: \{color.base.context.light.default.transparent-color\} |
 | :semantic: color.context.default.fg-main | :base: \{color.base.context.light.default.fg-main\} |
-| :semantic: color.context.default.fg-inverse | :base: \{color.base.context.light.default.fg-inverse\} |
 | :semantic: color.context.default.icon-main | :base: \{color.base.context.light.default.icon-main\} |
 | :semantic: color.context.danger.icon-main | :base: \{color.base.context.light.danger.icon-main\} |
+| :semantic: color.context.black.dim-main | :base: \{color.base.context.light.black.dim-main\} |
 </CxTable>
 
 ### Typography
@@ -24,10 +26,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.alert.large-title | :base: \{font.text.xlarge.strong\} |
-| :granular: font.alert.large-body | :base: \{font.text.large.normal\} |
-| :granular: font.alert.small-title | :base: \{font.text.large.strong\} |
-| :granular: font.alert.small-body | :base: \{font.text.medium.normal\} |
+| :granular: font.alert.large-title | :base: \{font.ui.xlarge.strong\} |
+| :granular: font.alert.large-body | :base: \{font.ui.large.normal\} |
+| :granular: font.alert.small-title | :base: \{font.ui.large.strong\} |
+| :granular: font.alert.small-body | :base: \{font.ui.medium.normal\} |
 </CxTable>
 
 ### Sizing
@@ -46,12 +48,15 @@ Design tokens organized by category with color-coded labels indicating their sco
 | --- | --- |
 | :granular: space.alert.large-padding-y | :base: \{space.unit.32\} |
 | :granular: space.alert.large-padding-x | :base: \{space.unit.32\} |
-| :granular: space.alert.large-gap | :base: \{space.unit.24\} |
+| :granular: space.alert.large-gap-main | :base: \{space.unit.24\} |
+| :granular: space.alert.large-gap-body | :base: \{space.unit.8\} |
 | :granular: space.alert.small-padding-y | :base: \{space.unit.16\} |
 | :granular: space.alert.small-padding-x | :base: \{space.unit.16\} |
-| :granular: space.alert.small-gap | :base: \{space.unit.16\} |
-| :granular: space.context.medium | :base: \{space.unit.16\} |
-| :granular: space.context.3xlarge | :base: \{space.unit.32\} |
+| :granular: space.alert.small-gap-main | :base: \{space.unit.16\} |
+| :granular: space.alert.small-gap-body | :base: \{space.unit.8\} |
+| :semantic: space.context.medium | :base: \{size.unit.16\} |
+| :semantic: space.context.small | :base: \{size.unit.12\} |
+| :semantic: space.context.3xlarge | :base: \{size.unit.32\} |
 </CxTable>
 
 ### Border Width
@@ -67,7 +72,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderRadius.alert.main | :semantic: \{borderRadius.context.medium\} |
+| :granular: borderRadius.alert.main | :semantic: \{borderRadius.base.alert.main\} |
 </CxTable>
 
 ### Box Shadow
@@ -75,7 +80,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :shared: shadow.Common.modal | :base: \{shadow.elevation.default.40\} |
+| :granular: shadow.alert.main | :semantic: \{shadow.context.large\} |
 </CxTable>
 
 </CxToken>

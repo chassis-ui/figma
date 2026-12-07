@@ -12,8 +12,8 @@ Properties that define the visual state and data presentation of bar chart eleme
 
 Controls the visibility and styling of vertical axis markers that provide value reference points and grid structure for data comparison and interpretation.
 
-- **true**
-- false
+- true
+- **false**
 
 ### Graph: markers: variant
 
@@ -43,7 +43,7 @@ Properties that define the visual state and data presentation of area chart elem
 
 <CxProp>
 
-### trend: variant
+### trend-direction: variant
 
 Controls the overall direction and visual emphasis of the area chart trend line, determining the data progression presentation and analytical focus.
 
@@ -54,21 +54,20 @@ Controls the overall direction and visual emphasis of the area chart trend line,
 
 Controls the visibility and styling of vertical axis markers that provide value reference points and grid structure for data interpretation.
 
-- **true**
-- false
+- true
+- **false**
 
 ### Graph: type: variant
 
-Specifies the visual presentation format of the nested graph component, determining whether linear or curved styling is applied for trend visualization.
+Specifies the visual presentation format of the nested graph component, determining whether a curved or a straight line is drawn for the trend.
 
-- **linear**
-- curved
+- wave
+- **line**
 
 ### Graph: markers: variant
 
 Controls the quantity and density of data point markers within the nested graph component, determining how many marker points are displayed for enhanced data point identification.
 
-- 3
 - **7**
 - 12
 - 30
@@ -99,20 +98,20 @@ Properties that define the visual state and performance presentation of gauge ch
 
 <CxProp>
 
-### type: variant
+### circle: variant
 
 Controls the structural shape and coverage of the gauge chart, determining the visual presentation format used for metric display.
 
-- **true**
-- false
+- **full**
+- horseshoe
+- semicircle
 
-### Graph: weight: variant
+### Graph: type: variant
 
-Specifies the thickness and visual prominence of the gauge indicator within the nested graph component for metric emphasis and visual hierarchy.
+Specifies how the nested graph component shows the value, as a filled part of the ring or as a needle on a colored scale.
 
-- thin
-- **medium**
-- tick
+- **fill**
+- needle
 
 </CxProp>
 
@@ -124,14 +123,14 @@ Properties that define the visual state and compositional presentation of donut 
 
 <CxProp>
 
-### type: variant
+### circle: variant
 
 Controls the layout arrangement and legend positioning of the donut chart, determining the spatial organization used for data presentation.
 
-- **bottom-legend**
-- type-legend
+- **vertical**
+- horizontal
 
-### Graph: segment: variant
+### Graph: slice: variant
 
 Controls the number of data segments within the nested graph component, determining how many segments are displayed in the donut chart for data categorization.
 
@@ -140,15 +139,5 @@ Controls the number of data segments within the nested graph component, determin
 - 4
 - 5
 - 10
-
-### Circle: weight: variant
-
-Specifies the thickness and visual prominence of the donut ring within the nested circle component for proportional emphasis and visual clarity.
-
-- **xsmall**
-- small
-- medium
-- large
-- xlarge
 
 </CxProp>

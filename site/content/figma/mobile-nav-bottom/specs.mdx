@@ -2,7 +2,7 @@ Technical specifications and design system values that define the visual and str
 
 <SpecsLegend />
 
-## Mobile Bottom Navigation
+## Nav Tabs
 
 Specifications for mobile navigation tab elements including measurements, colors, typography, and tab interaction styling attributes. These values define the tab presentation and section navigation properties for mobile bottom navigation tab implementations.
 
@@ -10,7 +10,7 @@ Specifications for mobile navigation tab elements including measurements, colors
 
 <CxSpec>
 
-### 1. Tab item
+### 1. Tab Item
 
 paddingTop:
 : space.unit.6
@@ -21,7 +21,7 @@ paddingBottom:
 itemSpacing:
 : space.unit.2
 
-### 2. Tab Text
+### 2. Label Asset
 
 @active:
 : false
@@ -30,7 +30,7 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.2xsmall.normal
+: font.ui.2xsmall.normal
 
 @active:
 : true
@@ -39,9 +39,9 @@ fill:
 : color.context.primary.base-color
 
 _typography:_
-: font.text.2xsmall.normal
+: font.ui.2xsmall.normal
 
-### 3. Tab Icon
+### 3. Icon Asset
 
 @active:
 : false
@@ -75,9 +75,9 @@ height:
 : size.unit.28
 
 paddingBottom:
-: space.unit.8
+: space.unit.6
 
-### 5. Floating Button Frame
+### 5. Floating Button
 
 @active:
 : false
@@ -92,7 +92,7 @@ fill:
 : color.context.primary.bg-idle
 
 borderRadius:
-: borderRadius.context.round-52
+: borderRadius.context.full
 
 boxShadow:
 : shadow.elevation.default.20
@@ -110,12 +110,12 @@ fill:
 : color.context.primary.bg-press
 
 _borderRadius:_
-: borderRadius.context.round-52
+: borderRadius.context.full
 
-boxShadow:
-: shadow.elevation.default.10
+_boxShadow:_
+: shadow.elevation.default.20
 
-### 6. Button Icon
+### 6. Floating Icon
 
 @active:
 : false
@@ -151,7 +151,7 @@ Specifications for mobile navigation action elements including measurements, col
 
 <CxSpec>
 
-### 1. Actions - Basic
+### 1. Nav Actions
 
 verticalPadding:
 : space.context.medium
@@ -172,7 +172,7 @@ Specifications for mobile navigation progress elements including measurements, c
 
 <CxSpec>
 
-### 1. Progress - Basic
+### 1. Nav Progress
 
 verticalPadding:
 : space.context.medium
@@ -189,23 +189,23 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.small.strong
+: font.ui.small.strong
 
 ### 3. Price Text
 
 fill:
-: color.context.default.fg-subtle
+: color.context.default.fg-main
 
 typography:
-: font.text.large.strong
+: font.ui.large.strong
 
 ### 4. Currency Text
 
 fill:
-: color.context.default.fg-subtle
+: color.context.default.fg-main
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
 
 ### 5. Title Text
 
@@ -213,7 +213,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.small.strong
+: font.ui.small.strong
 
 ### 6. Description Text
 
@@ -221,14 +221,14 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 ### 7. Status Frame
 
 itemSpacing:
-: space.base.4
+: space.unit.4
 
-### 8. Status Text
+### 8. Current Text, Division Text, Total Text
 
 Separate text boxes for current, division and total texts.
 
@@ -236,6 +236,6 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.xsmall.normal
+: font.ui.xsmall.normal
 
 </CxSpec>

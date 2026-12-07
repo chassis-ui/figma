@@ -54,15 +54,15 @@ Controls the visibility of text content elements that provide the primary messag
 - **true**
 - false
 
-### status -> type: variant
+### status -> status: variant
 
 @type:
 : sent
 
 Controls the status presentation format and delivery state communication of the message status element based on transmission and read confirmation requirements.
 
-- **pending**
-- delivered
+- **sent**
+- received
 - seen
 
 ### embed -> type: variant
@@ -72,9 +72,9 @@ Controls the status presentation format and delivery state communication of the 
 
 Controls the content presentation format and media integration approach of the embedded item based on content type and contextual requirements.
 
-- **image**
+- **image-text**
 - reply
-- image-reply
+- replied-image
 
 ### embed -> has-text: boolean
 
@@ -82,7 +82,7 @@ Controls the content presentation format and media integration approach of the e
 : true
 
 @embed:type:
-: image
+: image-text
 
 Controls the visibility and presentation of textual content that provides supporting information and context within embedded media displays.
 
@@ -106,6 +106,13 @@ Controls the input interface configuration and feature set availability of the m
 - **basic**
 - attachment
 - disabled
+
+### has-separator: boolean
+
+Controls the visibility of the separator line on top of the form.
+
+- **true**
+- false
 
 </CxProp>
 

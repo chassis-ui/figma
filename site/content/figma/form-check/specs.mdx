@@ -4,7 +4,7 @@ Technical specifications and design system values that define the visual and str
 
 ## Check Input
 
-Specifications for individual checkbox and radio button elements including measurements, colors, and state styling. These values define the input control appearance.
+Specifications for individual selection input elements including measurements, colors, typography, and styling attributes. These values define the core appearance and behavior properties for each check input variant.
 
 <ExampleImage img="check-input-specs" />
 
@@ -15,13 +15,10 @@ Specifications for individual checkbox and radio button elements including measu
 @size:
 : medium
 
-@state:
-: idle, disabled, error, success
-
-height:
+width:
 : size.icon.glyph.small
 
-width:
+height:
 : size.icon.glyph.small
 
 fill:
@@ -34,78 +31,48 @@ borderWidth:
 : borderWidth.form-input.regular
 
 borderRadius:
-: borderRadius.context.xsmall
+: borderRadius.context.small
 
 @size:
 : large
 
-@_state:_
-: idle, disabled, error, success
-
-height:
-: size.icon.glyph.medium
-
 width:
 : size.icon.glyph.medium
 
-_fill:_
-: color.form-input.[state].bg-regular
-
-_borderColor:_
-: color.form-input.[state].border
-
-_borderWidth:_
-: borderWidth.form-input.regular
-
-_borderRadius:_
-: borderRadius.context.xsmall
+height:
+: size.icon.glyph.medium
 
 @size:
 : small
 
-@_state:_
-: idle, disabled, error, success
+width:
+: size.icon.glyph.xsmall
 
 height:
 : size.icon.glyph.xsmall
 
-width:
-: size.icon.glyph.xsmall
+@type:
+: radio
 
-_fill:_
-: color.form-input.[state].bg-regular
-
-_borderColor:_
-: color.form-input.[state].border
-
-_borderWidth:_
-: borderWidth.form-input.regular
-
-_borderRadius:_
-: borderRadius.context.xsmall
+borderRadius:
+: borderRadius.context.full
 
 @state:
 : primary
 
-_height:_
-: size.icon.glyph.small
+borderColor:
+: color.context.primary.base-color
 
-_width:_
-: size.icon.glyph.small
+@state:
+: primary
+
+@checked:
+: true
 
 fill:
 : color.context.primary.base-color
 
-borderColor:
-: color.context.primary.base-color
-
-_borderWidth:_
-: borderWidth.form-input.regular
-
-_borderRadius:_
-: borderRadius.context.xsmall
-
-### 2. Check Icon
+### 2. Mark
 
 @state:
 : idle, disabled, error, success
@@ -123,7 +90,7 @@ fill:
 
 ## Form Check
 
-Specifications for complete form check layouts including label and input elements. These values define the structural appearance and spacing properties.
+Specifications for complete form check layouts including spacing relationships and component composition guidelines. These specifications ensure proper alignment and hierarchy across different form check configurations.
 
 <ExampleImage img="form-check-specs" />
 
@@ -131,7 +98,7 @@ Specifications for complete form check layouts including label and input element
 
 ### 1. Form Check
 
-gap:
+itemSpacing:
 : space.form-input.[size]-gap
 
 ### 2. Input Frame
@@ -139,28 +106,70 @@ gap:
 verticalPadding:
 : space.unit.2
 
+@type:
+: radio
+
+@size:
+: large
+
+verticalPadding:
+: space.unit.4
+
 ### 3. Check Text
 
+@state:
+: idle, disabled
+
 fill:
-: color.form-input.[state].fg-[active|inactive]
+: color.form-input.[state].fg-active
 
 typography:
-: font.text.[size].normal
+: font.ui.[size].normal
 
-### 4. Input Help
+@state:
+: error, success
+
+fill:
+: color.form-input.[state].help
+
+@state:
+: primary
+
+fill:
+: color.form-input.idle.fg-active
+
+### 4. Check Help
+
+@size:
+: medium, small
 
 itemSpacing:
 : space.unit.8
 
+@size:
+: large
+
+itemSpacing:
+: space.unit.12
+
 ### 5. Help Icon
 
+@state:
+: idle, disabled, error, success
+
 height:
-: size.form-input.[size]-icon
+: size.icon.glyph.[size]
 
 width:
-: size.form-input.[size]-icon
+: size.icon.glyph.[size]
 
 fill:
 : color.form-input.[state].help
+
+@state:
+: primary
+
+fill:
+: color.form-input.idle.help
 
 </CxSpec>

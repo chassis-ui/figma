@@ -19,7 +19,7 @@ horizontalPadding:
 : space.alert.[size]-padding-x
 
 itemSpacing:
-: space.alert.[size]-gap
+: space.alert.[size]-gap-main
 
 fill:
 : color.context.default.bg-main
@@ -34,7 +34,7 @@ borderWidth:
 : borderWidth.alert.main
 
 boxShadow:
-: shadow.common.modal
+: shadow.alert.main
 
 ### 2. Alert Icon
 
@@ -45,12 +45,12 @@ width:
 : size.alert.[size]-icon
 
 fill:
-: color.context.default.icon-main
+: color.context.[context].icon-main
 
 ### 3. Text Frame
 
 itemSpacing:
-: space.context.xsmall
+: space.alert.[size]-gap-body
 
 ### 4. Title Text
 
@@ -70,8 +70,17 @@ typography:
 
 ### 6. Actions Frame
 
+@size:
+: large
+
 itemSpacing:
 : space.context.medium
+
+@size:
+: small
+
+itemSpacing:
+: space.context.small
 
 </CxSpec>
 
@@ -92,13 +101,13 @@ horizontalPadding:
 : space.context.3xlarge
 
 fill:
-: color.context.default.dim-main
+: color.context.black.dim-main
 
 ### 2. Alert Window
 
 @size:large
 width:
-: 500px
+: 520px
 
 @size:small
 width:

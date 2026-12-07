@@ -1,4 +1,4 @@
-Technical specifications and design system values that define the visual and structural properties of notification components. These specifications ensure consistent implementation across design tools and development environments for system messaging and status communication interfaces.
+Technical specifications and design system values that define the visual and structural properties of notification components. These specifications ensure consistent implementation across design tools and development environments.
 
 <SpecsLegend />
 
@@ -31,10 +31,10 @@ borderColor:
 : color.context.[context].border-main
 
 borderRadius:
-: borderRadius.notification
+: borderRadius.notification.main
 
 borderWidth:
-: borderWidth.notification
+: borderWidth.notification.main
 
 @style:
 : solid
@@ -52,13 +52,13 @@ fill:
 : color.context.[context].bg-solid
 
 borderColor:
-: color.context.[context].transparent-color
+: none
 
 _borderRadius:_
-: borderRadius.notification
+: borderRadius.notification.main
 
-_borderWidth:_
-: borderWidth.notification
+borderWidth:
+: none
 
 ### 2. Icon
 
@@ -111,6 +111,14 @@ _typography:_
 itemSpacing:
 : space.context.small
 
+### 5. Close Frame
+
+width:
+: size.unit.24
+
+height:
+: size.unit.24
+
 </CxSpec>
 
 ## Rich Notification
@@ -121,7 +129,7 @@ Specifications for enhanced notification elements including measurements, colors
 
 <CxSpec>
 
-### 1. Notification
+### 1. Rich Notification
 
 @style:
 : basic
@@ -142,34 +150,34 @@ borderColor:
 : color.context.[context].border-main
 
 borderRadius:
-: borderRadius.notification
+: borderRadius.notification.main
 
 borderWidth:
-: borderWidth.notification
+: borderWidth.notification.main
 
 @style:
 : solid
 
 _verticalPadding:_
-: space.context.small
+: space.notification.padding-y
 
 _horizontalPadding:_
-: space.context.medium
+: space.notification.padding-x
 
 _itemSpacing:_
-: space.context.medium
+: space.notification.gap
 
 fill:
 : color.context.[context].bg-solid
 
 borderColor:
-: color.context.[context].transparent-color
+: none
 
 _borderRadius:_
-: borderRadius.notification
+: borderRadius.notification.main
 
-_borderWidth:_
-: borderWidth.notification
+borderWidth:
+: none
 
 ### 2. Icon
 
@@ -252,7 +260,7 @@ _typography:_
 spacing:
 : space.context.xsmall
 
-### 9. Actions Frame
+### 8. Actions Frame
 
 itemSpacing:
 : space.context.small

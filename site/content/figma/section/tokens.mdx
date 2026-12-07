@@ -20,6 +20,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: color.section.icon-medium | :semantic: \{color.context.default.icon-main\} |
 | :granular: color.section.icon-small | :semantic: \{color.context.default.icon-main\} |
 | :semantic: color.context.default.border-subtle | :base: \{color.base.context.light.default.border-subtle\} |
+| :semantic: color.context.default.link-main | :base: \{color.base.context.light.default.link-main\} |
+| :semantic: color.context.default.icon-subtle | :base: \{color.base.context.light.default.icon-subtle\} |
 </CxTable>
 
 ### Typography
@@ -27,12 +29,12 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.section.header-large | :base: \{font.text.large.strong\} |
-| :granular: font.section.header-medium | :base: \{font.text.medium.strong\} |
-| :granular: font.section.header-small | :base: \{font.text.small.strong\} |
-| :base: font.text.large.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.large\}, fontSize: \{typography.fontSize.text.large\}, letterSpacing: \{typography.letterSpacing.base.zero\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
-| :base: font.text.medium.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.medium\}, fontSize: \{typography.fontSize.text.medium\}, letterSpacing: \{typography.letterSpacing.base.zero\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
-| :base: font.text.small.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.small\}, fontSize: \{typography.fontSize.text.small\}, letterSpacing: \{typography.letterSpacing.base.zero\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
+| :granular: font.section.header-large | :base: \{font.ui.large.strong\} |
+| :granular: font.section.header-medium | :base: \{font.ui.medium.strong\} |
+| :granular: font.section.header-small | :base: \{font.ui.small.strong\} |
+| :base: font.ui.large.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.large\}, fontSize: \{typography.fontSize.ui.large\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
+| :base: font.ui.medium.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.medium\}, fontSize: \{typography.fontSize.ui.medium\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
+| :base: font.ui.small.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.small\}, fontSize: \{typography.fontSize.ui.small\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
 </CxTable>
 
 ### Sizing
@@ -51,10 +53,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: size.context.large | :base: \{size.unit.48\} |
-| :semantic: size.context.medium | :base: \{size.unit.40\} |
-| :semantic: size.context.small | :base: \{size.unit.32\} |
-| :semantic: size.context.xsmall | :base: \{size.unit.24\} |
+| :semantic: space.context.large | :base: \{size.unit.20\} |
+| :semantic: space.context.medium | :base: \{size.unit.16\} |
+| :semantic: space.context.small | :base: \{size.unit.12\} |
+| :semantic: space.context.xsmall | :base: \{size.unit.8\} |
 </CxTable>
 
 ### Border Width
@@ -63,6 +65,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 | Component Token | Base Token |
 | --- | --- |
 | :granular: borderWidth.section.main | :semantic: \{borderWidth.context.zero\} |
+| :semantic: borderWidth.context.medium | :base: \{size.unit.1\} |
+| :shared: borderWidth.asset.separator | :shared: \{size.asset.separator\} |
 </CxTable>
 
 ### Border Radius
@@ -71,7 +75,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | Component Token | Base Token |
 | --- | --- |
 | :granular: borderRadius.section.main | :semantic: \{borderRadius.context.large\} |
-| :shared: borderWidth.asset.separator | :shared: \{size.asset.separator\} |
+| :semantic: borderRadius.context.medium | :base: \{borderRadius.base.context.medium\} |
 </CxTable>
 
 ### Box Shadow
@@ -79,7 +83,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: shadow.section.main | :base: \{shadow.elevation.default.20\} |
+| :granular: shadow.section.main | :semantic: \{shadow.context.medium\} |
 </CxTable>
 
 </CxToken>

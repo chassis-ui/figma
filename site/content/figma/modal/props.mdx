@@ -2,7 +2,7 @@ Configurable properties that control the appearance, behavior, and functionality
 
 ## Modal Window
 
-Properties that define the visual state and interactive behavior of modal dialog elements that display focused content, detailed information, and interactive workflows requiring user attention.
+Properties that define the visual state and interactive behavior of modal dialog elements that display focused content, detailed information, and interactive workflows requiring user attention within structured interface layouts.
 
 <ExampleImage img="modal-window-props" />
 
@@ -36,16 +36,9 @@ Controls the visibility of a footer section that contains action buttons and sup
 - **true**
 - false
 
-### has-scrollbar: boolean
-
-Controls the visibility of scrolling functionality within the modal content area for managing overflow content.
-
-- true
-- **false**
-
 ### has-floating-close: boolean
 
-Controls the visibility of a floating close action element that allows users to dismiss the modal when no header is present.
+Controls the visibility of a floating close action element that allows users to dismiss the modal and return to the main interface when no header is present.
 
 - true
 - **false**
@@ -71,8 +64,8 @@ Controls the visibility of a back navigation element within the modal header for
 
 Controls the visibility of subtitle text within the modal header for additional context and information hierarchy.
 
-- true
-- **false**
+- **true**
+- false
 
 ### header -> has-assist: boolean
 
@@ -81,10 +74,10 @@ Controls the visibility of subtitle text within the modal header for additional 
 
 Controls the visibility of assistance elements within the modal header that provide help, guidance, or supplementary functionality.
 
-- true
-- **false**
+- **true**
+- false
 
-### header -> has-close: boolean
+### header -> has-close-button: boolean
 
 @has-header:
 : true
@@ -118,7 +111,7 @@ Controls the visibility of a tertiary action element within the modal footer for
 
 ## Modal Screen
 
-Properties that control the layout and content structure of fullscreen overlay elements that provide the foundational backdrop and positioning framework for modal presentations.
+Properties that control the layout and content structure of fullscreen overlay elements that provide the foundational backdrop and positioning framework for modal presentations with dimmed backgrounds and screen coverage controls.
 
 <ExampleImage img="modal-screen-props" />
 
@@ -132,7 +125,7 @@ Controls the layout dimensions and content organization of the modal screen base
 - large
 - medium
 - small
-- fullscreen-large
-- fullscreen-small
+- full-large
+- full-small
 
 </CxProp>

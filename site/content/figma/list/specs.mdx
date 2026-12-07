@@ -40,7 +40,7 @@ _itemSpacing:_
 : space.list.gap
 
 fill:
-: color.context.default.transparent-color
+: none
 
 ### 2. Edit Icon
 
@@ -54,7 +54,7 @@ width:
 : size.list.icon
 
 fill:
-: color.context.danger.base-color
+: color.context.danger.icon-main
 
 @state:
 : add
@@ -66,7 +66,7 @@ _width:_
 : size.list.icon
 
 fill:
-: color.context.success.base-color
+: color.context.success.icon-main
 
 @state:
 : selected
@@ -78,7 +78,7 @@ _width:_
 : size.list.icon
 
 fill:
-: color.context.primary.base-color
+: color.context.primary.icon-main
 
 @state:
 : unselected
@@ -90,7 +90,7 @@ _width:_
 : size.list.icon
 
 fill:
-: color.context.neutral.base-color
+: color.context.neutral.icon-main
 
 ### 3. Title
 
@@ -98,7 +98,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
 ### 4. Assist Text
 
@@ -106,7 +106,7 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
 ### 5. Assist Icon
 
@@ -119,7 +119,7 @@ width:
 fill:
 : color.context.default.fg-subtle
 
-### 5. Disclosure Icon
+### 6. Disclosure Icon
 
 height:
 : size.list.icon
@@ -128,7 +128,7 @@ width:
 : size.list.disclosure
 
 fill:
-: color.context.default.fg-subtle
+: color.list.disclosure
 
 ### 7. Separator
 
@@ -138,7 +138,7 @@ fill:
 paddingLeft:
 : space.list.padding-x
 
-gap:
+itemSpacing:
 : space.list.gap
 
 @flush:
@@ -147,7 +147,7 @@ gap:
 paddingLeft:
 : none
 
-_gap:_
+_itemSpacing:_
 : space.list.gap
 
 ### 8. Edit Indent
@@ -182,7 +182,7 @@ width:
 : size.list.icon
 
 fill:
-: color.context.default.icon-main
+: color.list.icon
 
 ### 11. Icon Indent
 
@@ -255,7 +255,7 @@ fill:
 : true
 
 horizontalPadding:
-: space.base.0
+: none
 
 _paddingTop:_
 : space.context.large
@@ -264,7 +264,7 @@ _paddingBottom:_
 : space.context.xsmall
 
 fill:
-: color.context.default.transparent-color
+: none
 
 ### 2. Header Text
 
@@ -272,7 +272,7 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.small.mass
+: font.ui.small.mass
 
 ### 3. Assist Text
 
@@ -280,9 +280,11 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 ### 4. Disclosure Frame
+
+A container frame used to create negative margins in Figma.
 
 height:
 : size.icon.glyph.small
@@ -290,13 +292,13 @@ height:
 ### 5. Disclosure Icon
 
 height:
-: size.list.icon
+: size.icon.glyph.small
 
 width:
 : size.list.disclosure
 
 fill:
-: color.context.default.fg-subtle
+: color.list.disclosure
 
 ### 6. Separator Line
 
@@ -337,7 +339,7 @@ fill:
 : true
 
 horizontalPadding:
-: space.base.0
+: none
 
 _paddingTop:_
 : space.context.xsmall
@@ -346,7 +348,7 @@ _paddingBottom:_
 : space.context.large
 
 fill:
-: color.context.default.transparent-color
+: none
 
 ### 2. Footer Text
 
@@ -354,9 +356,11 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 ### 3. Disclosure Frame
+
+A container frame used to create negative margins in Figma.
 
 height:
 : size.icon.glyph.small
@@ -364,12 +368,12 @@ height:
 ### 4. Disclosure Icon
 
 height:
-: size.list.icon
+: size.icon.glyph.small
 
 width:
 : size.list.disclosure
 
 fill:
-: color.context.default.fg-subtle
+: color.list.disclosure
 
 </CxSpec>

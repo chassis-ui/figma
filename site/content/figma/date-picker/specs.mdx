@@ -16,37 +16,37 @@ Specifications for individual date elements including measurements, colors, typo
 : idle, hover, active, today, weekend, outside
 
 height:
-: size.date-picker.day-height
+: size.datepicker.day-height
 
 width:
-: size.date-picker.day-width
+: size.datepicker.day-width
 
 fill:
-: color.date-picker.bg-[state]
+: color.datepicker.bg-[state]
 
 borderRadius:
-: borderRadius.date-picker.day
+: borderRadius.datepicker.day
 
 @state:
 : range-start
 
 _height:_
-: size.date-picker.day-height
+: size.datepicker.day-height
 
 _width:_
-: size.date-picker.day-width
+: size.datepicker.day-width
 
 fill:
-: color.date-picker.bg-active
+: color.datepicker.bg-active
 
 borderRadiusTopLeft:
-: borderRadius.date-picker.day
+: borderRadius.datepicker.day
 
 borderRadiusTopRight:
 : borderRadius.context.zero
 
 borderRadiusBottomLeft:
-: borderRadius.date-picker.day
+: borderRadius.datepicker.day
 
 borderRadiusBottomRight:
 : borderRadius.context.zero
@@ -55,37 +55,37 @@ borderRadiusBottomRight:
 : range-end
 
 _height:_
-: size.date-picker.day-height
+: size.datepicker.day-height
 
 _width:_
-: size.date-picker.day-width
+: size.datepicker.day-width
 
 fill:
-: color.date-picker.bg-active
+: color.datepicker.bg-active
 
 borderRadiusTopLeft:
 : borderRadius.context.zero
 
 borderRadiusTopRight:
-: borderRadius.date-picker.day
+: borderRadius.datepicker.day
 
 borderRadiusBottomLeft:
 : borderRadius.context.zero
 
 borderRadiusBottomRight:
-: borderRadius.date-picker.day
+: borderRadius.datepicker.day
 
 @state:
 : range-middle, range-today
 
 _height:_
-: size.date-picker.day-height
+: size.datepicker.day-height
 
 _width:_
-: size.date-picker.day-width
+: size.datepicker.day-width
 
 fill:
-: color.date-picker.bg-range
+: color.datepicker.bg-range
 
 borderRadius:
 : borderRadius.context.zero
@@ -96,46 +96,46 @@ borderRadius:
 : idle, hover, active, weekend, outside
 
 fill:
-: color.date-picker.fg-[state]
+: color.datepicker.fg-[state]
 
 typography:
-: font.date-picker.day
+: font.datepicker.day
 
 @state:
-: today, hover-today
+: today, today-hover
 
 fill:
-: color.date-picker.fg-today
+: color.datepicker.fg-today
 
 typography:
-: font.date-picker.today
+: font.datepicker.today
 
 @state:
-: selected, range-start, range-end
+: active, range-start, range-end
 
 fill:
-: color.date-picker.fg-active
+: color.datepicker.fg-active
 
 _typography:_
-: font.date-picker.day
+: font.datepicker.day
 
 @state:
 : range-middle
 
 fill:
-: color.date-picker.fg-idle
+: color.datepicker.fg-idle
 
 _typography:_
-: font.date-picker.day
+: font.datepicker.day
 
 @state:
 : range-today
 
 fill:
-: color.date-picker.fg-today
+: color.datepicker.fg-today
 
 typography:
-: font.date-picker.today
+: font.datepicker.today
 
 </CxSpec>
 
@@ -150,10 +150,10 @@ Specifications for calendar navigation elements including measurements, colors, 
 ### 1. Nav Item
 
 minHeight:
-: size.date-picker.day-height
+: size.datepicker.day-height
 
 minWidth:
-: size.date-picker.day-width
+: size.datepicker.day-width
 
 verticalPadding:
 : space.context.2xsmall
@@ -165,18 +165,18 @@ itemSpacing:
 : space.context.2xsmall
 
 fill:
-: color.date-picker.bg-[state]
+: color.datepicker.bg-[state]
 
 borderRadius:
-: borderRadius.date-picker.day
+: borderRadius.datepicker.day
 
 ### 2. Text
 
 fill:
-: color.date-picker.fg-[state]
+: color.datepicker.fg-[state]
 
 typography:
-: font.date-picker.label
+: font.datepicker.label
 
 ### 3. Caret
 
@@ -187,7 +187,7 @@ height:
 : size.icon.glyph.small
 
 fill:
-: color.date-picker.fg-[state]
+: color.datepicker.fg-[state]
 
 ### 4. Nav Icon
 
@@ -198,7 +198,7 @@ height:
 : size.icon.glyph.medium
 
 fill:
-: color.date-picker.fg-[state]
+: color.datepicker.fg-[state]
 
 </CxSpec>
 
@@ -213,7 +213,7 @@ Specifications for interactive text and month selection elements including measu
 ### 1. Label Item
 
 height:
-: size.date-picker.day-height
+: size.datepicker.day-height
 
 verticalPadding:
 : space.context.2xsmall
@@ -222,18 +222,18 @@ horizontalPadding:
 : space.context.xsmall
 
 fill:
-: color.date-picker.bg-[state]
+: color.datepicker.bg-[state]
 
 borderRadius:
-: borderRadius.date-picker.menu
+: borderRadius.datepicker.menu
 
 ### 2. Label Text
 
 fill:
-: color.date-picker.fg-[state]
+: color.datepicker.fg-[state]
 
 typography:
-: font.date-picker.label
+: font.datepicker.label
 
 </CxSpec>
 
@@ -248,63 +248,63 @@ Specifications for complete date selection interfaces including measurements, co
 ### 1. Date Picker
 
 @type:
-: basic, dual-vertical
+: single, vertical
 
 verticalPadding:
-: space.date-picker.padding-y
+: space.datepicker.padding-y
 
 horizontalPadding:
-: space.date-picker.padding-x
+: space.datepicker.padding-x
 
 itemSpacing:
 : space.context.zero
 
 fill:
-: color.date-picker.bg-main
+: color.datepicker.bg-main
 
 borderColor:
-: color.date-picker.border-main
+: color.datepicker.border-main
 
 borderRadius:
-: borderRadius.date-picker.main
+: borderRadius.datepicker.main
 
 borderWidth:
-: color.date-picker.main
+: borderWidth.datepicker.main
 
 boxShadow:
-: shadow.date-picker.main
+: shadow.datepicker.main
 
 @type:
-: dual-horizontal
+: horizontal
 
 _verticalPadding:_
-: space.date-picker.padding-y
+: space.datepicker.padding-y
 
 _horizontalPadding:_
-: space.date-picker.padding-x
+: space.datepicker.padding-x
 
 itemSpacing:
-: space.context.medium
+: space.unit.16
 
 _fill:_
-: color.date-picker.bg-main
+: color.datepicker.bg-main
 
 _borderColor:_
-: color.date-picker.border-main
+: color.datepicker.border-main
 
 _borderRadius:_
-: borderRadius.date-picker.main
+: borderRadius.datepicker.main
 
 _borderWidth:_
-: color.date-picker.main
+: borderWidth.datepicker.main
 
 _boxShadow:_
-: shadow.date-picker.main
+: shadow.datepicker.main
 
 ### 2. Dates Block
 
 itemSpacing:
-: space.date-picker.gap
+: space.datepicker.gap
 
 ### 3. Time Row
 
@@ -320,16 +320,16 @@ itemSpacing:
 ### 4. Menu Frame
 
 paddingRight:
-: space.context.xsmall
+: space.unit.8
 
 borderColor:
-: color.date-picker.border-subtle
+: color.datepicker.border-subtle
 
 borderWidthRight:
 : borderWidth.context.medium
 
 ### 5. Calendar Frame
 
-Simple container.
+Simple container
 
 </CxSpec>

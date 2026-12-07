@@ -4,7 +4,7 @@ Technical specifications and design system values that define the visual and str
 
 ## Form Input
 
-Specifications for outlined input elements including measurements, colors, typography, and styling attributes. These values define the core appearance and border emphasis for outlined form variants.
+Specifications for individual input elements including measurements, colors, typography, and styling attributes. These values define the core appearance and behavior properties for each input variant.
 
 <ExampleImage img="form-input-specs" />
 
@@ -21,18 +21,18 @@ horizontalPadding:
 : size.unit.12
 
 itemSpacing:
-: space.form-input.[size]-gap
+: space.form-input.medium-gap
 
 borderColor:
 : color.form-input.[state].border
 
 borderRadius:
-: borderRadius.form-input.[size]
+: borderRadius.form-input.medium
 
 borderWidth:
 : borderWidth.form-input.regular
 
-### 2. Icon
+### 2. Input Icon
 
 height:
 : size.form-input.medium-icon
@@ -41,7 +41,7 @@ width:
 : size.form-input.medium-icon
 
 fill:
-: color.form-input.[state].fg-active
+: color.form-input.[state].fg-[active|inactive]
 
 ### 3. Label Text
 
@@ -54,28 +54,25 @@ typography:
 ### 4. Input Text
 
 fill:
-: color.form-input.idle.fg-[active|inactive]
+: color.form-input.[state].fg-[active|inactive]
 
 typography:
 : font.form-input.floating-text
 
-### 5. Assist Frame
-
-verticalPadding:
-: space.unit.8
+### 5. Input Help
 
 itemSpacing:
 : space.unit.8
 
-### 6. Assist Text
+### 6. Help Text
 
 fill:
-: color.form-input.idle.help
+: color.form-input.[state].help
 
 typography:
 : font.assist.medium
 
-### 7. Assist Icon
+### 7. Help Icon
 
 height:
 : size.form-input.medium-icon
@@ -84,7 +81,7 @@ width:
 : size.form-input.medium-icon
 
 fill:
-: color.form-input.default.[state].help
+: color.form-input.[state].help
 
 ### 8. Caret Icon
 
@@ -95,37 +92,51 @@ width:
 : size.form-input.medium-caret
 
 fill:
-: color.form-input.default.[state].caret
+: color.form-input.[state].caret
+
+### 9. Calendar Icon
+
+@type:
+: date
+
+height:
+: size.form-input.medium-icon
+
+width:
+: size.form-input.medium-icon
+
+fill:
+: color.form-input.[state].fg-active
 
 </CxSpec>
 
 ## Form Field
 
-Specifications for composite field elements including labels, help text, and form input combinations. These values define the structural and informational properties for each field variant.
+Specifications for complete form field layouts including spacing relationships and component composition guidelines. These specifications ensure proper alignment and hierarchy across different form field configurations.
 
 <ExampleImage img="form-field-specs" />
 
 <CxSpec>
 
-### 1. Floating Form Field
+### 1. Outline Form Field
 
 itemSpacing:
 : space.context.xsmall
 
-### 2. Field Label Text
+### 2. Label Text
 
 fill:
-: color.context.default.fg-main
+: color.form-input.idle.help
 
 typography:
-: font.text.medium.strong
+: font.form-input.floating-label
 
-### 3. Help Frame
+### 3. Field Assist
 
 itemSpacing:
-: space.context.xsmall
+: space.unit.8
 
-### 4. Help Icon
+### 4. Icon
 
 height:
 : size.icon.glyph.small
@@ -142,6 +153,6 @@ fill:
 : color.form-input.[state].help
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 </CxSpec>

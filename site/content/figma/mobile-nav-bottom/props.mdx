@@ -14,7 +14,7 @@ Controls the navigation type and content organization, determining whether tabs,
 
 - **tabs**
 - actions
-- process
+- progress
 
 ### glass: variant
 
@@ -42,7 +42,7 @@ Controls the visibility of the iOS home indicator bar, providing appropriate spa
 Controls the visibility of additional content slots, enabling extended functionality and supplementary content integration.
 
 @type:
-: actions, process
+: actions, progress
 
 - **true**
 - false
@@ -83,6 +83,26 @@ Controls the tab presentation format and layout organization, determining whethe
 - **standard**
 - floating-action
 
+### Tab Item -> active: variant
+
+Controls whether the tab is the current one. An active tab shows its icon and label in the primary color.
+
+- **false**
+- true
+
+### Tab Item -> has-label: boolean
+
+Controls the visibility of the label under the icon.
+
+- **true**
+- false
+
+### Tab Item -> icon-instance: instance-swap
+
+Specifies which icon the tab displays.
+
+- **Placeholder Icon**
+
 </CxProp>
 
 ## Nav Actions
@@ -122,6 +142,6 @@ Properties that define the visual state and information organization of mobile n
 Controls the progress presentation format and information organization, determining whether purchase summary or step progress styling is applied for different process workflow requirements.
 
 - **purchase-summary**
-- step-progress
+- progress-step
 
 </CxProp>

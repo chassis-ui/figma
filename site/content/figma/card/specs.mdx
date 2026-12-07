@@ -24,6 +24,9 @@ borderRadius:
 borderWidth:
 : borderWidth.card.main
 
+boxShadow:
+: shadow.card.main
+
 ### 2. Image Frame
 
 Contained cards only.
@@ -123,8 +126,8 @@ _verticalPadding:_
 _horizontalPadding:_
 : space.context.[size]
 
-itemSpacing:
-: space.context.2xsmall
+_itemSpacing:_
+: space.context.xsmall
 
 ### 4. Title Frame
 
@@ -137,7 +140,7 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.context.label.[size]
+: font.card.[size]-subtitle
 
 ### 6. Title Text
 
@@ -145,7 +148,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.context.title.[size]
+: font.card.[size]-title
 
 ### 7. Body Text
 
@@ -153,7 +156,7 @@ fill:
 : color.context.default.fg-main
 
 typography:
-: font.context.body.[size]
+: font.card.[size]-body
 
 </CxSpec>
 
@@ -234,13 +237,13 @@ width:
 fill:
 : color.context.default.icon-main
 
-### 2. Header Text
+### 3. Header Text
 
 fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.[size].strong
+: font.ui.[size].strong
 
 </CxSpec>
 
@@ -271,7 +274,7 @@ itemSpacing:
 borderColor:
 : color.context.default.border-subtle
 
-borderWidthBottom:
+borderWidthTop:
 : borderWidth.card.main
 
 @size:
@@ -289,7 +292,7 @@ _itemSpacing:_
 _borderColor:_
 : color.context.default.border-subtle
 
-_borderWidthBottom:_
+_borderWidthTop:_
 : borderWidth.card.main
 
 @size:
@@ -307,7 +310,7 @@ _itemSpacing:_
 _borderColor:_
 : color.context.default.border-subtle
 
-_borderWidthBottom:_
+_borderWidthTop:_
 : borderWidth.card.main
 
 ### 2. Action Text
@@ -316,6 +319,6 @@ fill:
 : color.context.default.link-main
 
 typography:
-: font.text.[size].normal
+: font.ui.[size].normal
 
 </CxSpec>

@@ -35,9 +35,9 @@ Controls the visibility of an icon element that provides visual identification a
 @has-icon:
 : true
 
-Specifies which icon component to display when has-icon property is enabled.
+Specifies which icon component to display when providing visual identification and contextual representation within the section header.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 ### has-assist: boolean
 
@@ -45,6 +45,12 @@ Controls the visibility of supplementary elements that provide additional functi
 
 - **true**
 - false
+
+### asset-instance: instance-swap
+
+Specifies which Asset component displays the title of the section header.
+
+- **Basic Text Asset**
 
 ### has-separator: boolean
 
@@ -108,6 +114,25 @@ Controls the visibility of a tertiary action element that provides supplementary
 - **true**
 - false
 
+### has-icon: boolean
+
+@type:
+: action
+
+Controls the visibility of an icon element that provides visual identification and contextual representation within the section footer.
+
+- **true**
+- false
+
+### icon-instance: instance-swap
+
+@has-icon:
+: true
+
+Specifies which icon component to display when providing visual identification and contextual representation within the section footer.
+
+- **Placeholder Icon**
+
 ### has-assist: boolean
 
 @type:
@@ -138,7 +163,7 @@ Properties that define the visual state and content organization of block elemen
 
 <CxProp>
 
-### type: variant
+### style: variant
 
 Controls the content organization and layout structure of the section block based on content presentation and visual hierarchy requirements.
 
@@ -150,8 +175,8 @@ Controls the content organization and layout structure of the section block base
 
 Controls the spacing configuration of the section block, determining whether standard or minimal padding is applied for different layout density requirements.
 
-- **false**
 - true
+- **false**
 
 ### has-header: boolean
 
@@ -174,7 +199,11 @@ Controls the visibility of footer elements that provide action functionality and
 
 Controls the visibility of visual separator elements that provide clear boundaries and separation between the section and page content or other sections.
 
-- true
-- **false**
+- **true**
+- false
+
+### content: slot
+
+Allows to freely add and arrange content directly inside section block without detaching it.
 
 </CxProp>

@@ -2,7 +2,7 @@ Standardized design system values that define consistent visual properties acros
 
 ## Theming Tokens
 
-Design tokens organized by category with color-coded labels indicating their scope and impact level. Each token includes detailed specifications with values, usage guidelines, and customization options for comprehensive modal styling and behavior control.
+Design tokens organized by category with color-coded labels indicating their scope and impact level. Each token includes detailed specifications with values, usage guidelines, and customization options.
 
 <TokensLegend />
 
@@ -17,6 +17,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :semantic: color.context.default.fg-main | :base: \{color.base.context.light.default.fg-main\} |
 | :semantic: color.context.default.fg-subtle | :base: \{color.base.context.light.default.fg-subtle\} |
 | :semantic: color.context.default.border-subtle | :base: \{color.base.context.light.default.border-subtle\} |
+| :semantic: color.context.black.dim-main | :base: \{color.base.context.light.black.dim-main\} |
 </CxTable>
 
 ### Typography
@@ -24,12 +25,12 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.modal.large-title | :base: \{font.text.xlarge.strong\} |
-| :granular: font.modal.large-subtitle | :base: \{font.text.medium.normal\} |
-| :granular: font.modal.medium-title | :base: \{font.text.large.strong\} |
-| :granular: font.modal.medium-subtitle | :base: \{font.text.medium.normal\} |
-| :granular: font.modal.small-title | :base: \{font.text.medium.strong\} |
-| :granular: font.modal.small-subtitle | :base: \{font.text.medium.normal\} |
+| :granular: font.modal.large-title | :base: \{font.ui.xlarge.strong\} |
+| :granular: font.modal.large-subtitle | :base: \{font.ui.medium.normal\} |
+| :granular: font.modal.medium-title | :base: \{font.ui.large.strong\} |
+| :granular: font.modal.medium-subtitle | :base: \{font.ui.medium.normal\} |
+| :granular: font.modal.small-title | :base: \{font.ui.medium.strong\} |
+| :granular: font.modal.small-subtitle | :base: \{font.ui.medium.normal\} |
 </CxTable>
 
 ### Sizing
@@ -40,9 +41,11 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: size.modal.window-xlarge-w | :value: 1140 |
 | :granular: size.modal.window-large-w | :value: 800 |
 | :granular: size.modal.window-medium-w | :value: 560 |
+| :granular: size.modal.window-small-w | :value: 360 |
 | :granular: size.modal.window-xlarge-h | :value: 720 |
 | :granular: size.modal.window-large-h | :value: 600 |
 | :granular: size.modal.window-medium-h | :value: 480 |
+| :granular: size.modal.window-small-h | :value: 360 |
 </CxTable>
 
 ### Spacing
@@ -50,15 +53,19 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: space.modal.large-padding-y | :base: \{space.unit.32\} |
-| :granular: space.modal.large-padding-x | :base: \{space.unit.32\} |
-| :granular: space.modal.large-gap | :base: \{space.unit.32\} |
-| :granular: space.modal.medium-padding-y | :base: \{space.unit.24\} |
-| :granular: space.modal.medium-padding-x | :base: \{space.unit.24\} |
-| :granular: space.modal.medium-gap | :base: \{space.unit.24\} |
+| :granular: space.modal.large-padding-y | :base: \{space.unit.24\} |
+| :granular: space.modal.large-padding-x | :base: \{space.unit.24\} |
+| :granular: space.modal.large-gap | :base: \{space.unit.24\} |
+| :granular: space.modal.medium-padding-y | :base: \{space.unit.16\} |
+| :granular: space.modal.medium-padding-x | :base: \{space.unit.16\} |
+| :granular: space.modal.medium-gap | :base: \{space.unit.16\} |
 | :granular: space.modal.small-padding-y | :base: \{space.unit.16\} |
 | :granular: space.modal.small-padding-x | :base: \{space.unit.16\} |
 | :granular: space.modal.small-gap | :base: \{space.unit.16\} |
+| :semantic: space.context.3xlarge | :base: \{size.unit.32\} |
+| :semantic: space.context.medium | :base: \{size.unit.16\} |
+| :semantic: space.context.small | :base: \{size.unit.12\} |
+| :semantic: space.context.xsmall | :base: \{size.unit.8\} |
 </CxTable>
 
 ### Border Width
@@ -74,7 +81,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderRadius.modal.main | :semantic: \{borderRadius.context.medium\} |
+| :granular: borderRadius.modal.main | :semantic: \{borderRadius.base.modal.main\} |
 </CxTable>
 
 ### Box Shadow
@@ -82,7 +89,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: shadow.modal.main | :base: \{shadow.elevation.default.40\} |
+| :granular: shadow.modal.main | :base: \{shadow.context.large\} |
 </CxTable>
 
 </CxToken>

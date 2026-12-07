@@ -34,7 +34,7 @@ Controls whether the input appears populated with content or empty.
 - **true**
 - false
 
-### icon: boolean
+### has-icon: boolean
 
 Controls the visibility of an icon element positioned before the input text.
 
@@ -43,19 +43,29 @@ Controls the visibility of an icon element positioned before the input text.
 
 ### icon-instance: instance-swap
 
-@icon:
+@has-icon:
 : true
 
-Specifies which icon component to display when icon property is enabled.
+Specifies which icon component to display when has-icon property is enabled.
 
 - **Placeholder Icon**
 
-### help: boolean
+### has-help: boolean
 
 Controls the visibility of assistance text or elements positioned after the input.
 
 - **true**
 - false
+
+### has-scrollbar: boolean
+
+@type:
+: textarea
+
+Controls the visibility of a scrollbar at the end of the textarea input.
+
+- true
+- **false**
 
 </CxProp>
 
@@ -75,14 +85,14 @@ Controls the input component type used within the form field structure.
 - select
 - textarea
 
-### label: boolean
+### has-label: boolean
 
 Controls the visibility of descriptive text positioned above the input component.
 
 - **true**
 - false
 
-### help: boolean
+### has-help: boolean
 
 Controls the visibility of instructional or validation text positioned below the input component.
 

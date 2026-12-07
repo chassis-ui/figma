@@ -1,6 +1,6 @@
 {
-  "title": "Mobile Nav Top",
-  "description": "Top navigation bars for mobile interfaces, typically containing branding, page titles, and essential navigation or action controls.",
+  "title": "Mobile Top Navigation",
+  "description": "The top bar of a mobile screen: a status bar, a control bar with a title and actions, and slots for other bars.",
   "toc": true,
   "figmaPage": "Mobile Top Navigation"
 }

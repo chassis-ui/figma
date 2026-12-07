@@ -1,4 +1,4 @@
-Standardized design system values that define consistent visual properties across story components. These tokens ensure visual coherence while enabling flexible theme customization and brand adaptation for full-screen narrative and content browsing interfaces.
+Standardized design system values that define consistent visual properties across story components. These tokens ensure visual coherence while enabling flexible theme customization and brand adaptation.
 
 ## Theming Tokens
 
@@ -15,7 +15,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | --- | --- |
 | :semantic: color.context.default.fg-main | :base: \{color.base.context.light.default.fg-main\} |
 | :semantic: color.context.default.fg-subtle | :base: \{color.base.context.light.default.fg-subtle\} |
-| :semantic: color.context.default.fg-inverse | :base: \{color.base.context.light.default.fg-inverse\} |
+| :semantic: color.context.default.bg-main | :base: \{color.base.context.light.default.bg-main\} |
 | :semantic: color.context.default.border-main | :base: \{color.base.context.light.default.border-main\} |
 | :semantic: color.context.primary.base-color | :base: \{color.base.context.light.primary.base-color\} |
 </CxTable>
@@ -23,9 +23,9 @@ Design tokens organized by category with color-coded labels indicating their sco
 ### Typography
 
 <CxTable>
-| Component Token | Base Token |
+| Component Token | Value |
 | --- | --- |
-| :base: font.text.small.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.small\}, fontSize: \{typography.fontSize.text.small\}, letterSpacing: \{typography.letterSpacing.base.zero\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
+| :base: font.ui.small.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.small\}, fontSize: \{typography.fontSize.ui.small\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
 </CxTable>
 
 ### Sizing
@@ -46,7 +46,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: space.context.medium | :base: \{size.unit.16\} |
+| :base: space.unit.16 | :value: \{dimension.base.16\} |
 | :base: space.unit.8 | :value: \{dimension.base.8\} |
 | :base: space.unit.4 | :value: \{dimension.base.4\} |
 </CxTable>
@@ -64,7 +64,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: borderRadius.context.round-72 | :base: \{size.unit.36\} |
+| :semantic: borderRadius.context.full | :base: \{borderRadius.base.context.full\} |
+| :semantic: borderRadius.context.medium | :base: \{borderRadius.base.context.medium\} |
 </CxTable>
 
 </CxToken>

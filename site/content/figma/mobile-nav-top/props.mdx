@@ -13,12 +13,14 @@ Properties that define the visual state and structural organization of mobile na
 Controls the presentation context and visual hierarchy of the mobile navigation component, determining whether basic, modal, or stacked styling is applied for different interface contexts.
 
 - **basic**
-- modal
 - stack
+- modal
 
-### status: instance-swap
+### status-instance: instance-swap
 
 Specifies which status bar component to display within the mobile navigation container, providing system-level status information and platform-specific status bar styling.
+
+- **iPhone Island Status Bar**
 
 ### has-control-bar: boolean
 
@@ -41,12 +43,30 @@ Controls the visibility of the first utility slot within the mobile navigation c
 - **true**
 - false
 
+### slot-1-instance: instance-swap
+
+@has-slot-1:
+: true
+
+Specifies which Mobile Nav bar the first slot displays.
+
+- **Mobile Nav Search Bar**
+
 ### has-slot-2: boolean
 
 Controls the visibility of the second utility slot within the mobile navigation container, providing extended functionality and utility component integration.
 
 - **true**
 - false
+
+### slot-2-instance: instance-swap
+
+@has-slot-2:
+: true
+
+Specifies which Mobile Nav bar the second slot displays.
+
+- **Mobile Nav Chip Bar**
 
 ### has-separator: boolean
 
@@ -72,6 +92,13 @@ Controls the title positioning and content organization of the navigation contro
 - **center**
 - left
 - large
+
+### glass: variant
+
+Controls the visual style of the bar, determining whether the basic or the glass treatment is applied.
+
+- **false**
+- true
 
 ### has-title: boolean
 
@@ -108,6 +135,15 @@ Properties that define the visual state and content organization of mobile navig
 
 Controls the title presentation format and content structure of the navigation title element, determining whether basic, dropdown, subtitle, or specialized styling is applied for different informational requirements.
 
+- **basic**
+- subtitle
+- large
+- left
+- chat
+- dropdown
+- trip
+- logo
+
 </CxProp>
 
 ## Nav Action Item
@@ -121,6 +157,18 @@ Properties that define the visual state and interactive behavior of mobile navig
 ### type: variant
 
 Controls the action type and visual presentation of the navigation action element, determining whether back, menu, text, or icon-based styling is applied for different functional requirements.
+
+- **back**
+- parent
+- text-basic
+- text-emphasized
+- menu
+- close
+- icons
+- leading-icon
+- trailing-icon
+- pager
+- avatar
 
 ### state: variant
 
@@ -141,8 +189,8 @@ Properties that define the visual state and functional organization of mobile na
 
 ### has-left-action: boolean
 
-@type:
-: search
+@set:
+: Mobile Nav Search Bar
 
 Controls the visibility and type of left-side action elements within the navigation utility component, enabling leading-edge functionality and action organization for utility interfaces.
 
@@ -151,19 +199,44 @@ Controls the visibility and type of left-side action elements within the navigat
 
 ### has-right-action: boolean
 
-@type:
-: search
+@set:
+: Mobile Nav Search Bar
 
 Controls the visibility and type of right-side action elements within the navigation utility component, enabling trailing-edge functionality and supplementary action access for utility interfaces.
 
 - **true**
 - false
 
+### glass: variant
+
+@set:
+: Mobile Nav Search Bar, Chip Bar, Trip Bar, Calendar Bar
+
+Controls the visual style of the bar, determining whether the basic or the glass treatment is applied.
+
+- **false**
+- true
+
 ### state: variant
 
-@type:
-: segments
+@set:
+: Mobile Nav Segment Bar
 
 Controls the current state of the utility component interface, determining the active selection, interaction mode, or functional context for segmented controls and utility navigation elements.
+
+- **1**
+- 2
+- 3
+- 4
+
+### scroll: variant
+
+@set:
+: Mobile Nav Tab Bar
+
+Controls whether the tabs run past the edge of the bar or share its width.
+
+- **true**
+- false
 
 </CxProp>

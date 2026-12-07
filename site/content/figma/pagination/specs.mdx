@@ -13,7 +13,7 @@ Specifications for individual numeric page selection elements including measurem
 ### 1. Page Number
 
 @state:
-: idle, hover, disabled
+: idle, disabled
 
 verticalPadding:
 : space.unit.4
@@ -22,9 +22,24 @@ horizontalPadding:
 : space.unit.8
 
 fill:
-: color.context.default.bg-[state]
+: color.context.default.transparent-color
 
 borderRadius:
+: borderRadius.pagination.button
+
+@state:
+: hover
+
+_verticalPadding:_
+: space.unit.4
+
+_horizontalPadding:_
+: space.unit.8
+
+fill:
+: color.context.default.bg-hover
+
+_borderRadius:_
 : borderRadius.pagination.button
 
 @state:
@@ -48,19 +63,19 @@ _borderRadius:_
 : idle, hover, disabled
 
 fill:
-: color.button.default.fg-[state]
+: color.context.default.fg-[state]
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
 
 @state:
 : active
 
 fill:
-: color.button.primary.fg-solid
+: color.context.primary.fg-solid
 
 _typography:_
-: font.text.medium.strong
+: font.ui.medium.strong
 
 </CxSpec>
 
@@ -74,6 +89,9 @@ Specifications for directional navigation arrow elements including measurements,
 
 ### 1. Page Arrow
 
+@state:
+: idle, disabled
+
 verticalPadding:
 : space.unit.6
 
@@ -81,12 +99,27 @@ horizontalPadding:
 : space.unit.6
 
 fill:
-: color.context.default.bg-[state]
+: color.context.default.transparent-color
 
 borderRadius:
 : borderRadius.pagination.button
 
-### 2. Page Icon
+@state:
+: hover, press
+
+_verticalPadding:_
+: space.unit.6
+
+_horizontalPadding:_
+: space.unit.6
+
+fill:
+: color.context.default.bg-[state]
+
+_borderRadius:_
+: borderRadius.pagination.button
+
+### 2. Icon
 
 height:
 : size.unit.20
@@ -107,7 +140,7 @@ Specifications for numbered page navigation elements including measurements, col
 
 <CxSpec>
 
-### 1. Simple Paginator
+### 1. Simple Pagination
 
 verticalPadding:
 : space.context.medium
@@ -116,12 +149,9 @@ horizontalPadding:
 : space.context.medium
 
 itemSpacing:
-: space.context.2xsmall
+: space.context.medium
 
 ### 2. Separator
-
-@variant:
-: default
 
 height:
 : size.asset.separator
@@ -139,7 +169,7 @@ Specifications for enhanced pagination elements including measurements, colors, 
 
 <CxSpec>
 
-### 1. Advanced Paginator
+### 1. Advanced Pagination
 
 verticalPadding:
 : space.context.medium
@@ -150,7 +180,7 @@ horizontalPadding:
 itemSpacing:
 : space.context.medium
 
-### 2. Per Page Frame
+### 2. Options Frame
 
 @size:
 : large
@@ -164,23 +194,23 @@ itemSpacing:
 _itemSpacing:_
 : space.context.xsmall
 
-### 3. Per Page Text
+### 3. Text Before
 
 fill:
 : color.context.default.fg-main
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
-### 4. Summary Text
+### 4. State Text
 
 fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
-### 5. Page Nav Frame
+### 5. Nav Frame
 
 @size:
 : large
@@ -193,14 +223,6 @@ itemSpacing:
 
 _itemSpacing:_
 : space.context.xsmall
-
-### 6. Separator
-
-height:
-: size.asset.separator
-
-fill:
-: color.context.default.border-subtle
 
 </CxSpec>
 
@@ -212,7 +234,7 @@ Specifications for minimal dot-based navigation elements including measurements,
 
 <CxSpec>
 
-### 1. Dot Paginator
+### 1. Dot Pagination
 
 verticalPadding:
 : space.context.xsmall
@@ -223,10 +245,10 @@ horizontalPadding:
 itemSpacing:
 : space.pagination.dot-gap
 
-### 1. Page Dot
+### 2. \_ Page Dot
 
-@active:
-: true
+@state:
+: active
 
 height:
 : size.pagination.dot-active-h
@@ -235,13 +257,13 @@ width:
 : size.pagination.dot-active-w
 
 fill:
-: color.context.default.icon-main
+: color.pagination.dot-active
 
 borderRadius:
-: borderRadius.pagination.dot
+: borderRadius.pagination.dot-active
 
-@active:
-: false
+@state:
+: idle
 
 height:
 : size.pagination.dot-idle-h
@@ -250,9 +272,9 @@ width:
 : size.pagination.dot-idle-w
 
 fill:
-: color.context.default.icon-subtle
+: color.pagination.dot-idle
 
-_borderRadius:_
-: borderRadius.pagination.dot
+borderRadius:
+: borderRadius.pagination.dot-idle
 
 </CxSpec>

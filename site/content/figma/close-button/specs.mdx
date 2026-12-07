@@ -45,7 +45,7 @@ fill:
 : color.context.[context].fg-main
 
 @state:
-: hover, press
+: hover
 
 _height:_
 : size.button.[size]-icon
@@ -55,6 +55,18 @@ _width:_
 
 fill:
 : color.context.[context].icon-main
+
+@state:
+: press
+
+_height:_
+: size.button.[size]-icon
+
+_width:_
+: size.button.[size]-icon
+
+fill:
+: color.context.[context].link-active
 
 @state:
 : disabled

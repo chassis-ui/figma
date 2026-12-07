@@ -16,10 +16,11 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: color.context.default.bg-main | :base: \{color.base.context.light.default.bg-main\} |
+| :semantic: color.context.default.bg-even | :base: \{color.base.context.light.default.bg-even\} |
 | :semantic: color.context.default.bg-solid | :base: \{color.base.context.light.default.bg-solid\} |
 | :semantic: color.context.default.fg-main | :base: \{color.base.context.light.default.fg-main\} |
 | :semantic: color.context.default.fg-solid | :base: \{color.base.context.light.default.fg-solid\} |
+| :semantic: color.context.default.border-main | :base: \{color.base.context.light.default.border-main\} |
 | :semantic: color.context.default.transparent-color | :base: \{color.base.context.light.default.transparent-color\} |
 </CxTable>
 
@@ -28,8 +29,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.notification.title | :base: \{font.text.large.strong\} |
-| :granular: font.notification.message | :base: \{font.text.medium.normal\} |
+| :granular: font.notification.title | :base: \{font.ui.large.strong\} |
+| :granular: font.notification.message | :base: \{font.ui.medium.normal\} |
 </CxTable>
 
 ### Sizing
@@ -48,6 +49,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: space.notification.padding-y | :base: \{space.unit.12\} |
 | :granular: space.notification.padding-x | :base: \{space.unit.16\} |
 | :granular: space.notification.gap | :base: \{space.unit.16\} |
+| :semantic: space.context.medium | :base: \{size.unit.16\} |
 | :semantic: space.context.small | :base: \{size.unit.12\} |
 | :semantic: space.context.xsmall | :base: \{size.unit.8\} |
 | :semantic: space.context.2xsmall | :base: \{size.unit.4\} |
@@ -58,7 +60,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderRadius.notification.main | :base: \{borderRadius.context.medium\} |
+| :granular: borderRadius.notification.main | :semantic: \{borderRadius.base.notification.main\} |
 </CxTable>
 
 ### Border Width
@@ -66,7 +68,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: borderWidth.notification.main | :base: \{borderWidth.context.medium\} |
+| :granular: borderWidth.notification.main | :semantic: \{borderWidth.context.medium\} |
 </CxTable>
 
 </CxToken>

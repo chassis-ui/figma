@@ -17,7 +17,7 @@ Controls the content presentation method and interactive capabilities of the dat
 - button
 - icon
 - badge
-- check
+- option
 - custom
 
 ### icon-instance: instance-swap
@@ -27,7 +27,7 @@ Controls the content presentation method and interactive capabilities of the dat
 
 Specifies which icon component to display when the data cell includes icon elements for visual representation and identification.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 </CxProp>
 
@@ -43,8 +43,8 @@ Properties that control the layout, functionality, and interactive behavior of t
 
 Controls the content type displayed within the header cell, determining whether text content or checkbox element is shown for column identification or selection capabilities.
 
-- **true**
-- false
+- true
+- **false**
 
 ### filtering: variant
 
@@ -87,12 +87,16 @@ Properties that define the visual state and interactive behavior of horizontal c
 
 Controls the presentation state and functional capabilities of the row, determining visual emphasis, interaction feedback, and operational context.
 
-- **header**
+- **head**
 - odd
 - even
 - hover
 - active
 - edit
+
+### columns: slot
+
+Allows to freely add and arrange cells directly inside the table row without detaching it.
 
 </CxProp>
 
@@ -111,21 +115,21 @@ Controls the structural configuration of the table container, determining scroll
 - **basic**
 - sticky
 
-### header: boolean
+### has-header: boolean
 
 Controls the visibility of table header elements that provide column identification and organizational structure.
 
 - **true**
 - false
 
-### search: boolean
+### has-search: boolean
 
 Controls the visibility of search functionality that enables users to filter and locate specific data within the table.
 
 - **true**
 - false
 
-### pager: boolean
+### has-pager: boolean
 
 Controls the visibility of pagination elements that manage navigation through large datasets and content organization.
 
@@ -135,5 +139,7 @@ Controls the visibility of pagination elements that manage navigation through la
 ### table-instance: instance-swap
 
 Specifies which table component structure to display within the container, allowing for flexible table composition and layout management.
+
+- **Data Table**
 
 </CxProp>

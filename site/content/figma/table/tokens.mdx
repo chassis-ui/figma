@@ -21,10 +21,9 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: color.table.bg-head | :semantic: \{color.context.default.bg-evident\} |
 | :granular: color.table.bg-data | :semantic: \{color.context.default.bg-main\} |
 | :granular: color.table.bg-alt | :semantic: \{color.context.default.bg-even\} |
-| :granular: color.table.bg-hover | :semantic: \{color.context.default.bg-evident\} |
+| :granular: color.table.bg-hover | :semantic: \{color.context.default.dim-slight\} |
 | :granular: color.table.bg-active | :semantic: \{color.context.default.bg-highlight\} |
-| :granular: color.table.bg-edit | :semantic: \{color.palette.warning.10\} |
-| :granular: color.section.default.fg-medium | :semantic: \{color.context.default.fg-main\} |
+| :granular: color.table.bg-edit | :semantic: \{color.context.warning.bg-even\} |
 </CxTable>
 
 ### Typography
@@ -32,9 +31,9 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: font.table.data-text | :base: \{font.text.small.normal\} |
-| :granular: font.table.head-text | :base: \{font.text.small.strong\} |
-| :semantic: font.section.header-medium | :base: \{font.text.medium.strong\} |
+| :granular: font.table.data-text | :base: \{font.ui.small.normal\} |
+| :granular: font.table.head-text | :base: \{font.ui.small.strong\} |
+| :semantic: font.section.header-medium | :base: \{font.ui.medium.strong\} |
 </CxTable>
 
 ### Sizing
@@ -43,6 +42,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 | Component Token | Base Token |
 | --- | --- |
 | :semantic: size.icon.glyph.xsmall | :base: \{size.unit.16\} |
+| :shared: size.asset.indicator | :base: \{size.unit.4\} |
 </CxTable>
 
 ### Spacing
@@ -53,8 +53,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: space.table.cell-padding-y | :base: \{space.unit.8\} |
 | :granular: space.table.cell-padding-x | :base: \{space.unit.8\} |
 | :granular: space.table.cell-gap | :base: \{space.unit.8\} |
-| :granular: space.context.medium | :base: \{size.unit.16\} |
-| :granular: space.context.2xsmall | :base: \{size.unit.4\} |
+| :semantic: space.context.medium | :base: \{size.unit.16\} |
+| :semantic: space.context.2xsmall | :base: \{size.unit.4\} |
+| :base: space.unit.6 | :value: \{dimension.base.6\} |
+| :base: space.unit.2 | :value: \{dimension.base.2\} |
 </CxTable>
 
 ### Border Width
@@ -78,8 +80,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: shadow.table.main | :base: \{shadow.context.none\} |
-| :shared: shadow.nav-left.main | :base: color: \{color.palette.black.t-20\}<br />type: dropShadow<br />x: \{dimension.base.5\}<br />y: \{dimension.base.0\}<br />blur: \{dimension.base.20\}<br />spread: \{dimension.base.n5\}<br /><br />color: \{color.palette.black.t-10\}<br />type: dropShadow<br />x: \{dimension.base.d25\}<br />y: \{dimension.base.0\}<br />blur: \{dimension.base.10\}<br />spread: \{dimension.base.nd25\} |
+| :granular: shadow.table.main | :semantic: \{shadow.context.none\} |
+| :shared: shadow.nav-left.main | :base: color: \{color.primitive.black.t-20\}<br />type: dropShadow<br />x: \{dimension.base.5\}<br />y: \{dimension.base.0\}<br />blur: \{dimension.base.20\}<br />spread: \{dimension.base.n5\}<br /><br />color: \{color.primitive.black.t-10\}<br />type: dropShadow<br />x: \{dimension.base.d25\}<br />y: \{dimension.base.0\}<br />blur: \{dimension.base.10\}<br />spread: \{dimension.base.nd25\} |
 </CxTable>
 
 </CxToken>

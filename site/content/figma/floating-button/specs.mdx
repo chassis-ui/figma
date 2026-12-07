@@ -2,7 +2,7 @@ Technical specifications and design system values that define the visual and str
 
 <SpecsLegend />
 
-## Floating Buttons
+## Floating Button
 
 Specifications for elevated button elements including measurements, colors, typography, shadow properties, and elevation styling attributes. These values define the core appearance, elevation behavior, and Material Design FAB-equivalent properties for each floating button variant.
 
@@ -15,65 +15,74 @@ Specifications for elevated button elements including measurements, colors, typo
 @size:
 : medium
 
-padding-y:
+verticalPadding:
 : space.context.small
 
-padding-x:
+horizontalPadding:
 : space.context.small
 
-gap:
+itemSpacing:
 : space.context.xsmall
 
-color.background:
+fill:
 : color.button.[context].bg-[state]
 
 borderRadius:
-: borderRadius.context.round
-
-boxShadow:
-: shadow.elevation.default.30
+: borderRadius.context.full
 
 @size:
 : large
 
-padding-y:
+verticalPadding:
 : space.context.medium
 
-padding-x:
+horizontalPadding:
 : space.context.medium
 
-_gap:_
+_itemSpacing:_
 : space.context.xsmall
 
-_color.background:_
+_fill:_
 : color.button.[context].bg-[state]
 
 _borderRadius:_
-: borderRadius.context.round
-
-_boxShadow:_
-: shadow.elevation.default.30
+: borderRadius.context.full
 
 @size:
 : small
 
-padding-y:
+verticalPadding:
 : space.context.xsmall
 
-padding-x:
+horizontalPadding:
 : space.context.xsmall
 
-_gap:_
+_itemSpacing:_
 : space.context.xsmall
 
-_color.background:_
+_fill:_
 : color.button.[context].bg-[state]
 
 _borderRadius:_
-: borderRadius.context.round
+: borderRadius.context.full
 
-_boxShadow:_
+@state:
+: idle, press
+
+boxShadow:
 : shadow.elevation.default.30
+
+@state:
+: hover
+
+boxShadow:
+: shadow.elevation.default.40
+
+@state:
+: disabled
+
+boxShadow:
+: shadow.elevation.default.20
 
 ### 2. Icon Start
 
@@ -88,7 +97,10 @@ fill:
 
 ### 3. Label Frame
 
-padding-x:
+verticalPadding:
+: space.unit.2
+
+horizontalPadding:
 : space.context.2xsmall
 
 ### 4. Label Text
@@ -97,7 +109,7 @@ fill:
 : color.button.[context].fg-[state]
 
 typography:
-: font.text.small.strong
+: font.ui.small.strong
 
 ### 5. Badge Frame
 
@@ -140,64 +152,73 @@ fill:
 @size:
 : medium
 
-padding-y:
+verticalPadding:
 : space.context.small
 
-padding-x:
+horizontalPadding:
 : space.context.small
 
-gap:
+itemSpacing:
 : space.context.xsmall
 
-color.background:
+fill:
 : color.button.[context].bg-[state]
 
 borderRadius:
-: borderRadius.context.round
-
-boxShadow:
-: shadow.elevation.default.30
+: borderRadius.context.full
 
 @size:
 : large
 
-padding-y:
+verticalPadding:
 : space.context.medium
 
-padding-x:
+horizontalPadding:
 : space.context.medium
 
-_gap:_
+_itemSpacing:_
 : space.context.xsmall
 
-_color.background:_
+_fill:_
 : color.button.[context].bg-[state]
 
 _borderRadius:_
-: borderRadius.context.round
-
-_boxShadow:_
-: shadow.elevation.default.30
+: borderRadius.context.full
 
 @size:
 : small
 
-padding-y:
+verticalPadding:
 : space.context.xsmall
 
-padding-x:
+horizontalPadding:
 : space.context.xsmall
 
-_gap:_
+_itemSpacing:_
 : space.context.xsmall
 
-_color.background:_
+_fill:_
 : color.button.[context].bg-[state]
 
 _borderRadius:_
-: borderRadius.context.round
+: borderRadius.context.full
 
-_boxShadow:_
+@state:
+: idle, press
+
+boxShadow:
 : shadow.elevation.default.30
+
+@state:
+: hover
+
+boxShadow:
+: shadow.elevation.default.40
+
+@state:
+: disabled
+
+boxShadow:
+: shadow.elevation.default.20
 
 </CxSpec>

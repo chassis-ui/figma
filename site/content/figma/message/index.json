@@ -1,6 +1,6 @@
 {
   "title": "Message",
-  "description": "Contextual feedback components that communicate information, success confirmations, warnings, or errors to users in response to their actions.",
+  "description": "Chat components that display the messages of a conversation, its status lines and suggested replies, with a form to write and send a message.",
   "toc": true,
   "figmaPage": "Message"
 }

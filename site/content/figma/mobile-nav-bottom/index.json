@@ -1,6 +1,6 @@
 {
-  "title": "Mobile Nav Bottom",
-  "description": "Bottom navigation bars for mobile interfaces, providing primary navigation options in thumb-friendly locations at the bottom of the screen.",
+  "title": "Mobile Bottom Navigation",
+  "description": "A bar at the bottom of a mobile screen with tabs, action buttons or a progress summary.",
   "toc": true,
   "figmaPage": "Mobile Bottom Navigation"
 }

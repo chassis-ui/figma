@@ -1,10 +1,10 @@
-Technical specifications and design system values that define the visual and structural properties of message components. These specifications ensure consistent implementation across design tools and development environments for messaging and conversational interface contexts.
+Technical specifications and measurements for message components that ensure consistent implementation and precise visual rendering across different messaging platforms and conversational interface contexts.
 
 <SpecsLegend />
 
 ## Chat Message
 
-Specifications for individual message elements including measurements, colors, typography, and styling attributes. These values define the conversational content presentation and behavior properties for each message variant with received, sent, and group message capabilities.
+Individual message elements that display conversational content with precise dimensional and spacing specifications for consistent messaging visualization and optimal conversation readability.
 
 <ExampleImage img="chat-message-specs" />
 
@@ -21,13 +21,13 @@ Container row for message bubble.
 : true
 
 paddingRight:
-: space.base.36
+: space.unit.36
 
 paddingBottom:
-: space.base.36
+: space.unit.36
 
 paddingLeft:
-: space.base.36
+: space.unit.36
 
 @type:
 : group
@@ -36,13 +36,13 @@ paddingLeft:
 : false
 
 _paddingRight:_
-: space.base.36
+: space.unit.36
 
-_paddingBottom:_
-: space.base.36
+paddingBottom:
+: space.unit.8
 
-paddingLeft:
-: space.base.8
+_paddingLeft:_
+: space.unit.36
 
 @type:
 : received
@@ -51,13 +51,13 @@ paddingLeft:
 : true
 
 paddingRight:
-: space.base.64
+: space.unit.64
 
 paddingBottom:
-: space.base.12
+: space.unit.12
 
 paddingLeft:
-: space.base.8
+: space.unit.8
 
 @type:
 : received
@@ -65,14 +65,14 @@ paddingLeft:
 @is-final:
 : false
 
-_paddingRight:_
-: space.base.64
+paddingRight:
+: space.unit.64
 
 paddingBottom:
-: space.base.8
+: space.unit.8
 
-_paddingLeft:_
-: space.base.8
+paddingLeft:
+: space.unit.8
 
 @type:
 : sent
@@ -81,13 +81,13 @@ _paddingLeft:_
 : true
 
 paddingRight:
-: space.base.8
+: space.unit.8
 
 paddingBottom:
-: space.base.12
+: space.unit.12
 
 paddingLeft:
-: space.base.64
+: space.unit.64
 
 @type:
 : sent
@@ -95,22 +95,24 @@ paddingLeft:
 @is-final:
 : false
 
-_paddingRight:_
-: space.base.8
+paddingRight:
+: space.unit.8
 
 paddingBottom:
-: space.base.8
+: space.unit.8
 
-_paddingLeft:_
-: space.base.64
+paddingLeft:
+: space.unit.64
 
 ### 2. Content Frame
+
+Actual message bubble.
 
 @type:
 : received, group
 
 verticalPadding:
-: space.base.8
+: space.unit.8
 
 fill:
 : color.message.bg-received
@@ -125,7 +127,7 @@ boxShadow:
 : sent
 
 _verticalPadding:_
-: space.base.8
+: space.unit.8
 
 fill:
 : color.message.bg-sent
@@ -139,23 +141,35 @@ _boxShadow:_
 ### 3. Message Frame
 
 horizontalPadding:
-: space.base.12
+: space.unit.12
 
 ### 4. Message Text
 
+@type:
+: received, group
+
 fill:
-: color.context.default.fg-main
+: color.message.fg-received
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
+
+@type:
+: sent
+
+fill:
+: color.message.fg-sent
+
+_typography:_
+: font.ui.medium.normal
 
 ### 5. Sender Frame
 
 horizontalPadding:
-: space.base.12
+: space.unit.12
 
 itemSpacing:
-: space.context.2xsmall
+: space.unit.4
 
 ### 6. Sender Name
 
@@ -163,7 +177,7 @@ fill:
 : color.context.default.icon-main
 
 typography:
-: font.text.medium.strong
+: font.ui.medium.strong
 
 ### 7. Sender Role
 
@@ -171,7 +185,7 @@ fill:
 : color.message.fg-received
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
 opacity:
 : opacity.context.fg-subtle
@@ -179,10 +193,10 @@ opacity:
 ### 8. Shared Frame
 
 horizontalPadding:
-: space.base.12
+: space.unit.12
 
 itemSpacing:
-: space.base.8
+: space.unit.8
 
 opacity:
 : opacity.context.fg-subtle
@@ -222,7 +236,7 @@ fill:
 : color.message.fg-received
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 @type:
 : sent
@@ -231,7 +245,7 @@ fill:
 : color.message.fg-sent
 
 _typography:_
-: font.text.small.normal
+: font.ui.small.normal
 
 ### 11. Time Text
 
@@ -242,7 +256,7 @@ fill:
 : color.message.fg-received
 
 typography:
-: font.text.xsmall.normal
+: font.ui.xsmall.normal
 
 opacity:
 : opacity.context.fg-subtle
@@ -254,33 +268,23 @@ fill:
 : color.message.fg-sent
 
 _typography:_
-: font.text.xsmall.normal
+: font.ui.xsmall.normal
 
 _opacity:_
 : opacity.context.fg-subtle
 
-### 12. Status Icon
+### 12. Status Checks
+
+With status: received, Check 1 has the fill of seen.
 
 @status:
-: pending
-
-width:
-: size.icon.glyph.2xsmall
-
-height:
-: size.icon.glyph.2xsmall
+: sent
 
 fill:
-: color.context.default.fg-slight
+: color.context.default.border-subtle
 
 @status:
 : seen
-
-_width:_
-: size.icon.glyph.2xsmall
-
-_height:_
-: size.icon.glyph.2xsmall
 
 fill:
 : color.context.default.icon-main
@@ -288,16 +292,16 @@ fill:
 ### 13. Avatar
 
 width:
-: size.base.32
+: size.unit.24
 
 height:
-: size.base.32
+: size.unit.24
 
 </CxSpec>
 
 ## Message Form
 
-Specifications for message input interface elements including measurements, colors, and interaction styling attributes. These values define the form structure and content creation properties for message composition with attachment and submission capabilities.
+Input interface elements that enable message creation with precise dimensional and interaction specifications for consistent content input and optimal user experience.
 
 <ExampleImage img="message-form-specs" />
 
@@ -305,47 +309,65 @@ Specifications for message input interface elements including measurements, colo
 
 ### 1. Message Form
 
+@type:
+: basic, attachment
+
 verticalPadding:
-: space.base.8
+: space.unit.8
 
 horizontalPadding:
-: space.base.8
+: space.unit.8
 
 itemSpacing:
-: space.base.8
+: space.unit.8
 
 fill:
 : color.message.bg-form
 
-### 2. Message Button
+@type:
+: disabled
+
+verticalPadding:
+: space.unit.12
+
+horizontalPadding:
+: space.unit.16
+
+_itemSpacing:_
+: space.unit.8
+
+_fill:_
+: color.message.bg-form
+
+### 2. Attach Button, Send Button
 
 width:
-: size.base.40
+: size.unit.32
 
 height:
-: size.base.40
+: size.unit.32
 
-### 3. Button Icon
+### 3. Attach Icon, Send Icon
 
 width:
-: size.base.32
+: size.icon.glyph.medium
 
 height:
-: size.base.32
+: size.icon.glyph.medium
 
 fill:
 : color.message.fg-form
 
-### 4. Attachment Preview
+### 4. Image 1, Image 2
 
 width:
-: size.base.64
+: size.unit.64
 
 height:
-: size.base.64
+: size.unit.64
 
 borderRadius:
-: borderRadius.context.medium
+: borderRadius.context.small
 
 ### 5. Disabled Text
 
@@ -353,30 +375,30 @@ fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 </CxSpec>
 
 ## Embed Item
 
-Specifications for embedded content elements including measurements, colors, and layout styling attributes. These values define the rich media integration and reply threading properties for embedded content variants with image and text display capabilities.
+Rich content elements that display embedded media within messages with precise dimensional and layout specifications for consistent content integration and optimal media presentation.
 
 <ExampleImage img="embed-item-specs" />
 
 <CxSpec>
 
-### 1. Embed Message
+### 1. \_ Embed Message
 
 verticalPadding:
-: space.base.8
+: space.unit.4
 
 horizontalPadding:
-: space.base.8
+: space.unit.4
 
 ### 2. Content Frame
 
 @type:
-: image
+: image-text
 
 fill:
 : color.message.bg-embed
@@ -385,10 +407,13 @@ borderRadius:
 : borderRadius.context.small
 
 @type:
-: reply, image-reply
+: reply, replied-image
+
+verticalPadding:
+: space.unit.8
 
 _fill:_
-: color.context.default.dim-slight
+: color.message.bg-embed
 
 _borderRadius:_
 : borderRadius.context.small
@@ -399,46 +424,43 @@ borderColor:
 borderWidthLeft:
 : borderWidth.asset.indicator
 
-### 3. Text Frame
+### 3. Text Asset
 
 verticalPadding:
-: space.base.8
+: space.unit.8
 
 horizontalPadding:
-: space.base.12
+: space.unit.12
 
-### 4. Embed Text
+### 4. Text
 
 fill:
 : color.message.fg-embed
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
-### 5. Shared Frame
+### 5. Message Frame
 
-@variant:
-: default
+@type:
+: replied-image
 
 horizontalPadding:
-: space.base.12
+: space.unit.12
 
 paddingTop:
-: space.base.4
+: space.unit.4
 
 itemSpacing:
-: space.base.8
+: space.unit.8
 
-opacity:
-: opacity.context.fg-subtle
-
-### 6. Image Frame
+### 6. Media Frame
 
 width:
-: size.base.64
+: size.unit.64
 
 height:
-: size.base.64
+: size.unit.64
 
 </CxSpec>
 
@@ -453,27 +475,27 @@ Specifications for chat status indicator elements including measurements, colors
 ### 1. Chat Status
 
 horizontalPadding:
-: space.base.8
+: space.unit.8
 
 paddingTop:
-: space.base.4
+: space.context.xsmall
 
 paddingBottom:
-: space.base.16
+: space.context.medium
 
-### 2. Text Frame
+### 2. Status Asset
 
 @type:
 : compact, detailed
 
 verticalPadding:
-: space.base.2
+: space.unit.2
 
 horizontalPadding:
-: space.base.8
+: space.unit.8
 
 fill:
-: color.context.default.bg-evident
+: color.message.bg-status
 
 borderRadius:
 : borderRadius.context.small
@@ -481,11 +503,11 @@ borderRadius:
 @type:
 : emphasized
 
-_verticalPadding:_
-: space.context.3xsmall
+verticalPadding:
+: space.unit.4
 
 _horizontalPadding:_
-: space.context.small
+: space.unit.8
 
 fill:
 : color.context.black.dim-main
@@ -496,16 +518,16 @@ _borderRadius:_
 boxShadow:
 : shadow.message.main
 
-### 4. Status Text
+### 3. Status Text
 
 @type:
 : compact, detailed
 
 fill:
-: color.context.default.fg-main
+: color.message.fg-status
 
 typography:
-: font.text.small.normal
+: font.ui.small.normal
 
 @type:
 : emphasized
@@ -514,6 +536,6 @@ fill:
 : color.context.black.fg-solid
 
 _typography:_
-: font.text.small.normal
+: font.ui.small.normal
 
 </CxSpec>

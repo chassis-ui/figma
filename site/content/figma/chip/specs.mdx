@@ -39,7 +39,7 @@ borderRadius:
 : borderRadius.chip.[size]
 
 borderWidth:
-: borderWidth.chip
+: borderWidth.chip.main
 
 @_context:_
 : default, alternate
@@ -199,7 +199,7 @@ horizontalPadding:
 : space.chip.[size]-padding-x
 
 fill:
-: color.context.[context].bg-evident
+: color.context.[context].bg-even
 
 borderColor:
 : color.context.[context].transparent-color
@@ -223,7 +223,7 @@ _horizontalPadding:_
 : space.chip.[size]-padding-x
 
 fill:
-: color.context.[context].bg-even
+: color.context.[context].bg-evident
 
 _borderColor:_
 : color.context.[context].transparent-color
@@ -366,7 +366,7 @@ _width:_
 : size.chip.[size]-icon
 
 fill:
-: color.context.[context].fg-disabled
+: color.context.[context].fg-slight
 
 </CxSpec>
 
@@ -407,7 +407,7 @@ borderWidth:
 : borderWidth.context.large
 
 @state:
-: hover, press
+: hover
 
 _minHeight:_
 : size.chip.[size]-main
@@ -428,7 +428,31 @@ _borderRadius:_
 : borderRadius.chip.[size]
 
 _borderWidth:_
-: borderWidth.chip.main
+: borderWidth.context.large
+
+@state:
+: press
+
+_minHeight:_
+: size.chip.[size]-main
+
+_verticalPadding:_
+: space.chip.[size]-padding-y
+
+_horizontalPadding:_
+: space.chip.[size]-padding-x
+
+fill:
+: color.context.[context].dim-slight
+
+borderColor:
+: color.context.[context].fg-main
+
+_borderRadius:_
+: borderRadius.chip.[size]
+
+_borderWidth:_
+: borderWidth.context.large
 
 @state:
 : disabled
@@ -451,8 +475,8 @@ borderColor:
 _borderRadius:_
 : borderRadius.chip.[size]
 
-borderWidth:
-: borderWidth.chip
+_borderWidth:_
+: borderWidth.context.large
 
 ### 2. Avatar
 

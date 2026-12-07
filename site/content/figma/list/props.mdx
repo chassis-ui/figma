@@ -8,14 +8,14 @@ Properties that define the visual state and interactive behavior of individual l
 
 <CxProp>
 
-### flush: boolean
+### flush: variant
 
 Controls the spacing variant of the list item, determining whether standard or minimal padding is applied.
 
 - true
 - **false**
 
-### type: variant
+### content: variant
 
 Controls the content presentation method and visual structure of the list item.
 
@@ -49,36 +49,69 @@ Controls the visibility of interactive states for modification capabilities and 
 Controls the text layout and information hierarchy within the list item content structure.
 
 - **basic**
-- details
+- detail
 - subtitle
 - input-placeholder
 - input-text
 
-### title: text
+### text-title: text
 
 Specifies the primary text content displayed as the main heading or label within the list item.
 
-### details: text
+- **Title**
+
+### text-details: text
+
+@text-type:
+: detail
 
 Specifies the secondary descriptive text content that provides additional context and information.
 
-### subtitle: text
+- **Details**
+
+### text-subtitle: text
+
+@text-type:
+: subtitle
 
 Specifies the hierarchical secondary text content that creates categorized information structure.
 
-### value: text
+- **Subtitle**
+
+### text-input: text
+
+@text-type:
+: input-placeholder, input-text
 
 Specifies the text content displayed in editable list items, covering both placeholder and active user-entered data states.
 
+- **Input Text**
+
 ### icon-instance: instance-swap
+
+@content:
+: icon
 
 Specifies which icon component to display when the list item includes icon elements.
 
+- **Placeholder Icon**
+
 ### edit-state: variant
+
+@has-edit:
+: true
 
 Specifies which edit state component to display when has-edit property is enabled.
 
+- add
+- **remove**
+- selected
+- unselected
+
 ### disclosure-direction: variant
+
+@has-disclosure:
+: true
 
 Controls the directional orientation of disclosure indicators for expandable content.
 
@@ -88,20 +121,36 @@ Controls the directional orientation of disclosure indicators for expandable con
 
 ### assist-type: variant
 
+@has-assist:
+: true
+
 Controls the type of supplementary element displayed when has-assist property is enabled.
 
 - **basic**
 - icon
-- info
 - check
+- info
+- popup
+- badge
+- switch
 
 ### assist-text: text
 
+@has-assist:
+: true
+
 Specifies the text content displayed within assistance elements for contextual information.
 
-### assist-icon: instance-swap
+- **Assist**
+
+### assist-icon-instance: instance-swap
+
+@assist-type:
+: icon
 
 Specifies which icon component to display within assistance elements when assist-type requires icon presentation.
+
+- **Placeholder Icon**
 
 </CxProp>
 
@@ -113,26 +162,26 @@ Properties that control the layout and content structure of list header elements
 
 <CxProp>
 
-### flush: boolean
+### flush: variant
 
 Controls the spacing variant of the list header, determining whether standard or minimal padding is applied.
 
-- **true**
-- false
+- true
+- **false**
 
 ### has-disclosure: boolean
 
 Controls the visibility of directional indicators for expandable sections and content organization.
 
-- true
-- **false**
+- **true**
+- false
 
 ### has-assist: boolean
 
 Controls the visibility of supplementary elements that provide additional functionality within header context.
 
-- true
-- **false**
+- **true**
+- false
 
 </CxProp>
 
@@ -144,19 +193,19 @@ Properties that control the layout and content structure of list footer elements
 
 <CxProp>
 
-### flush: boolean
+### flush: variant
 
 Controls the spacing variant of the list footer, determining whether standard or minimal padding is applied.
 
-- **true**
-- false
+- true
+- **false**
 
 ### has-disclosure: boolean
 
 Controls the visibility of directional indicators for expandable content within footer context.
 
-- true
-- **false**
+- **true**
+- false
 
 </CxProp>
 
@@ -168,7 +217,7 @@ Properties that define the visual state and interactive behavior of specialized 
 
 <CxProp>
 
-### colored: variant
+### color: variant
 
 Controls the visual styling and colored indicator elements for event categorization and identification.
 
@@ -177,24 +226,17 @@ Controls the visual styling and colored indicator elements for event categorizat
 
 ### has-disclosure: boolean
 
-Controls the visibility of directional indicators for expandable event content and detailed information.
+Controls the visibility of directional indicators for expandable content and navigation hierarchy.
 
-- true
-- **false**
+- **true**
+- false
 
 ### has-assist: boolean
 
 Controls the visibility of supplementary elements that provide additional functionality and contextual information.
 
-- true
-- **false**
-
-### has-edit: boolean
-
-Controls the visibility of interactive states for modification capabilities and selection status.
-
-- true
-- **false**
+- **true**
+- false
 
 </CxProp>
 
@@ -206,12 +248,12 @@ Properties that define the interactive behavior and action configuration of swip
 
 <CxProp>
 
-### swipe: variant
+### direction: variant
 
 Controls the directional orientation of swipe gestures for revealing hidden actions and functionality.
 
-- **left**
-- right
+- **swipe-left**
+- swipe-right
 
 ### type: variant
 

@@ -32,6 +32,9 @@ Controls the interactive state and visual feedback of the dropdown item based on
 
 Controls the visibility of an icon element that provides visual identification and categorization within the dropdown item.
 
+- **true**
+- false
+
 ### icon-instance: instance-swap
 
 @has-icon:
@@ -39,7 +42,7 @@ Controls the visibility of an icon element that provides visual identification a
 
 Specifies which icon component to display when has-icon property is enabled.
 
-- **Icon Placeholder**
+- **Placeholder Icon**
 
 ### has-disclosure: boolean
 
@@ -58,9 +61,9 @@ Properties that define the visual state and organizational structure of containe
 
 <CxProp>
 
-### variant: variant
+### type: variant
 
-Controls the layout configuration and presentation approach of the dropdown menu container based on content organization requirements.
+Controls the functional capabilities and interaction patterns of the dropdown menu, determining whether search functionality is available for filtering options.
 
 - **basic**
 - searchable
@@ -86,12 +89,19 @@ Properties that define the visual state and positioning behavior of trigger elem
 
 <CxProp>
 
-### direction: variant
+### orientation: variant
 
 Controls the expansion direction of the dropdown menu overlay relative to the trigger button element, optimizing menu visibility based on available screen space.
 
 - **down**
 - up
+
+### show-menu: boolean
+
+Controls the visibility of the dropdown menu that opens from the button.
+
+- **true**
+- false
 
 ### dropdown: slot
 

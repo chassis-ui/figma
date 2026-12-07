@@ -1,4 +1,4 @@
-Standardized design system values that define consistent visual properties across message components. These tokens ensure visual coherence while enabling flexible theme customization for messaging and conversational interfaces.
+Design tokens that control the visual appearance, spacing, and behavioral characteristics of message components, ensuring consistent conversational communication across different messaging contexts and maintaining design system coherence.
 
 ## Theming Tokens
 
@@ -26,6 +26,10 @@ Design tokens organized by category with color-coded labels indicating their sco
 | :granular: color.message.bg-status | :semantic: \{color.context.default.dim-slight\} |
 | :semantic: color.context.default.fg-subtle | :base: \{color.base.context.light.default.fg-subtle\} |
 | :semantic: color.context.default.border-subtle | :base: \{color.base.context.light.default.border-subtle\} |
+| :semantic: color.context.default.icon-main | :base: \{color.base.context.light.default.icon-main\} |
+| :semantic: color.context.default.cue-main | :base: \{color.base.context.light.default.cue-main\} |
+| :semantic: color.context.black.dim-main | :base: \{color.base.context.light.black.dim-main\} |
+| :semantic: color.context.black.fg-solid | :base: \{color.base.context.light.black.fg-solid\} |
 </CxTable>
 
 ### Typography
@@ -33,10 +37,29 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :base: font.text.medium.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.medium\}, fontSize: \{typography.fontSize.text.medium\}, letterSpacing: \{typography.letterSpacing.text.base\}, paragraphSpacing: \{typography.paragraphSpacing.text.base\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
-| :base: font.text.medium.strong | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.strong\}, lineHeight: \{typography.lineHeight.text.medium\}, fontSize: \{typography.fontSize.text.medium\}, letterSpacing: \{typography.letterSpacing.text.base\}, paragraphSpacing: \{typography.paragraphSpacing.text.base\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
-| :base: font.text.small.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.small\}, fontSize: \{typography.fontSize.text.small\}, letterSpacing: \{typography.letterSpacing.text.base\}, paragraphSpacing: \{typography.paragraphSpacing.text.base\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
-| :base: font.text.xsmall.normal | :value: \{fontFamily: \{typography.fontFamily.text\}, fontWeight: \{typography.fontWeight.text.normal\}, lineHeight: \{typography.lineHeight.text.xsmall\}, fontSize: \{typography.fontSize.text.xsmall\}, letterSpacing: \{typography.letterSpacing.text.base\}, paragraphSpacing: \{typography.paragraphSpacing.text.base\}, textCase: \{typography.textCase.base.none\}, textDecoration: \{typography.textDecoration.base.none\}\} |
+| :base: font.ui.medium.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.medium\}, fontSize: \{typography.fontSize.ui.medium\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
+| :base: font.ui.medium.strong | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.strong\}, lineHeight: \{typography.lineHeight.ui.medium\}, fontSize: \{typography.fontSize.ui.medium\}, letterSpacing: \{typography.letterSpacing.ui.strong\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
+| :base: font.ui.small.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.small\}, fontSize: \{typography.fontSize.ui.small\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
+| :base: font.ui.xsmall.normal | :value: \{fontFamily: \{typography.fontFamily.ui\}, fontWeight: \{typography.fontWeight.ui.normal\}, lineHeight: \{typography.lineHeight.ui.xsmall\}, fontSize: \{typography.fontSize.ui.xsmall\}, letterSpacing: \{typography.letterSpacing.ui.normal\}, paragraphSpacing: \{typography.paragraphSpacing.base.zero\}\} |
+</CxTable>
+
+### Sizing
+
+<CxTable>
+| Component Token | Base Token |
+| --- | --- |
+| :shared: size.icon.glyph.medium | :base: \{size.unit.24\} |
+| :shared: size.icon.glyph.small | :base: \{size.unit.20\} |
+</CxTable>
+
+### Spacing
+
+<CxTable>
+| Component Token | Base Token |
+| --- | --- |
+| :semantic: space.context.medium | :base: \{size.unit.16\} |
+| :semantic: space.context.xsmall | :base: \{size.unit.8\} |
+| :semantic: space.context.2xsmall | :base: \{size.unit.4\} |
 </CxTable>
 
 ### Border Width
@@ -53,8 +76,8 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: borderRadius.context.medium | :base: \{borderRadius.base.medium\} |
-| :semantic: borderRadius.context.small | :base: \{borderRadius.base.small\} |
+| :semantic: borderRadius.context.medium | :base: \{borderRadius.base.context.medium\} |
+| :semantic: borderRadius.context.small | :base: \{borderRadius.base.context.small\} |
 </CxTable>
 
 ### Box Shadow
@@ -62,7 +85,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :granular: shadow.message.main | :base: \{shadow.elevation.default.10\} |
+| :granular: shadow.message.main | :base: \{shadow.context.small\} |
 </CxTable>
 
 ### Opacity
@@ -70,7 +93,7 @@ Design tokens organized by category with color-coded labels indicating their sco
 <CxTable>
 | Component Token | Base Token |
 | --- | --- |
-| :semantic: opacity.context.fg-subtle | :value: 0.5 |
+| :semantic: opacity.context.fg-subtle | :value: \{opacity.base.context.fg-subtle\} |
 </CxTable>
 
 </CxToken>

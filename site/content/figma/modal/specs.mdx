@@ -22,7 +22,7 @@ borderRadius:
 : borderRadius.modal.main
 
 borderWidth:
-: borderWidth.context.medium
+: borderWidth.modal.main
 
 boxShadow:
 : shadow.modal.main
@@ -32,25 +32,25 @@ boxShadow:
 Local component
 
 verticalPadding:
-: space.context.medium
+: space.modal.medium-padding-y
 
 horizontalPadding:
 : space.modal.medium-padding-x
 
 itemSpacing:
-: space.context.medium
+: space.modal.medium-gap
 
 ### 3. Back Button
 
-Link Icon-Button component with custom sizing. See cx.comp.button-link for more.
+Link Icon-Button component with custom sizing. See the Button - Link page for more.
 
 height:
-: size.base.28
+: size.unit.28
 
 width:
-: size.base.28
+: size.unit.28
 
-### 4. Modal Title
+### 4. Title Asset
 
 fill:
 : color.context.default.fg-main
@@ -58,7 +58,7 @@ fill:
 typography:
 : font.modal.medium-title
 
-### 5. Modal Subtitle
+### 5. Subtitle Asset
 
 fill:
 : color.context.default.fg-main
@@ -66,40 +66,40 @@ fill:
 typography:
 : font.modal.medium-subtitle
 
-### 6. Modal Assist
+### 6. Header Assist
 
 fill:
 : color.context.default.fg-subtle
 
 typography:
-: font.text.medium.normal
+: font.ui.medium.normal
 
 ### 7. Close Button
 
-Close Button component. See cx.comp.close-button for more.
+Close Button component. See the Close Button page for more.
 
-### 8. Floating Button
+### 8. Floating Icon-Button
 
-Floating Icon-Button component. See cx.comp.floating-button for more.
+Floating Icon-Button component. See the Floating Button page for more.
 
 ### 9. Modal Footer
 
 Local component
 
 verticalPadding:
-: space.context.medium
+: space.modal.medium-padding-y
 
 horizontalPadding:
 : space.modal.medium-padding-x
 
 itemSpacing:
-: space.context.medium
+: space.modal.medium-gap
 
 </CxSpec>
 
 ## Modal Screen
 
-Specifications for the full-interface modal screen backdrop and window sizing including measurements, colors, and layout attributes. These values define the appearance and behavior properties for each modal screen variant with size-specific spacing and dimension specifications.
+Specifications for full-interface modal elements including measurements, colors, typography, and styling attributes. These values define the comprehensive appearance and behavior properties for each modal screen variant with extensive presentation capabilities and interactive features.
 
 <ExampleImage img="modal-screen-specs" />
 
@@ -107,61 +107,52 @@ Specifications for the full-interface modal screen backdrop and window sizing in
 
 ### 1. Modal Screen
 
-@variant:
+@size:
 : xlarge, large, medium
 
 verticalPadding:
-: space.base.72
+: space.unit.72
 
 horizontalPadding:
-: space.base.72
+: space.unit.72
 
 fill:
-: color.context.default.dim-main
+: color.context.black.dim-main
 
-@variant:
+@size:
 : small
 
 verticalPadding:
-: space.base.32
+: space.context.3xlarge
 
 horizontalPadding:
-: space.base.32
+: space.context.3xlarge
 
 _fill:_
-: color.context.default.dim-main
+: color.context.black.dim-main
 
-@variant:
+@size:
 : full-large, full-small
 
 verticalPadding:
-: space.base.0
+: space.unit.0
 
 horizontalPadding:
-: space.base.0
+: space.unit.0
 
 _fill:_
-: color.context.default.dim-main
+: color.context.black.dim-main
 
 ### 2. Modal Window
 
 @size:
-: xlarge, large, medium
+: xlarge, large, medium, small
 
 width:
 : size.modal.window-[size]-w
 
 height:
 : size.modal.window-[size]-h
-
-@size:
-: small
-
-width:
-: fill
-
-height:
-: hug
 
 @size:
 : full-large, full-small
