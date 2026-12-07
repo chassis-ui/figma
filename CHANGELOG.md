@@ -4,6 +4,18 @@ Changes to the documentation of the Chassis Figma libraries at
 [chassis-ui.com/figma](https://chassis-ui.com/figma/) and to the tooling of this repository, by
 date. The site has no version, and nothing of the repository is published.
 
+## 2026-11-18
+
+### Added
+
+- **Mobile Button**: a new component page for the Figma page Mobile Button, with the variants,
+  props, specs and tokens of Mobile Button and Mobile Icon-Button. Its images are not in the
+  released image set yet.
+
+- **Segment**: a new component page for the Figma page Nav - Segment, with the variants, props,
+  specs and tokens tabs of Nav Segment Item and Nav Segments. Its images are not in a release of
+  the website assets yet.
+
 ## 2026-11-15
 
 ### Changed

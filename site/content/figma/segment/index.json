@@ -1,0 +1,6 @@
+{
+  "title": "Segment",
+  "description": "A segmented control for navigation: a rounded bar of items, with the selected item raised on its own surface.",
+  "toc": true,
+  "figmaPage": "Nav - Segment"
+}

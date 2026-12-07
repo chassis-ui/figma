@@ -1,0 +1,167 @@
+Different configurations and states available for mobile button components to accommodate various use cases, user interactions, and visual requirements. These variants provide flexibility in appearance, behavior, and hierarchy while maintaining design consistency across the system.
+
+## Mobile Button
+
+Interactive elements that trigger actions when tapped on a mobile screen. They come in solid, simple and outline types, in three contexts and three sizes, with idle, press and disabled states and no hover state. Mobile Icon-Button is the same button with an icon and no label.
+
+### Context Variants
+
+The color of the button. Primary is for the main action of a view, danger for destructive actions, and white for dark or colored backgrounds.
+
+<CxVariant img="mobile-button-context-primary">
+
+#### Primary
+
+The color of the main action of a view. The badge takes the white context.
+
+**Solid Badge**
+
+@context:
+: white
+
+</CxVariant>
+
+<CxVariant img="mobile-button-context-danger">
+
+#### Danger
+
+The color of a destructive action, such as deleting an item. The badge takes the white context.
+
+**Solid Badge**
+
+@context:
+: white
+
+</CxVariant>
+
+<CxVariant img="mobile-button-context-white">
+
+#### White
+
+A white button for dark or colored backgrounds. The badge takes the primary context.
+
+**Solid Badge**
+
+@context:
+: primary
+
+</CxVariant>
+
+### Type Variants
+
+The visual weight of the button: a filled background, a border with no background, or neither.
+
+<CxVariant img="mobile-button-type-solid">
+
+#### Solid
+
+A filled background in the color of the context. The label and the icons take the foreground color of the context.
+
+**Solid Badge**
+
+@context:
+: white
+
+</CxVariant>
+
+<CxVariant img="mobile-button-type-outline">
+
+#### Outline
+
+A border in the color of the context and no background. The label and the icons take the color of the border.
+
+**Solid Badge**
+
+@context:
+: primary
+
+</CxVariant>
+
+<CxVariant img="mobile-button-type-simple">
+
+#### Simple
+
+No background and no border. The label and the icons take the icon color of the context.
+
+**Solid Badge**
+
+@context:
+: primary
+
+</CxVariant>
+
+### Size Variants
+
+The scale of the button. The size sets the height, the padding, the gap, the radius, the font and the size of the icons.
+
+<CxVariant img="mobile-button-size-large">
+
+#### Large
+
+The largest size, 48px high. It suits the main action of a mobile screen.
+
+**Solid Badge**
+
+@size:
+: large
+
+</CxVariant>
+
+<CxVariant img="mobile-button-size-medium">
+
+#### Medium
+
+The default size, 40px high.
+
+**Solid Badge**
+
+@size:
+: medium
+
+</CxVariant>
+
+<CxVariant img="mobile-button-size-small">
+
+#### Small
+
+The smallest size, 32px high. It suits dense layouts and secondary actions.
+
+**Solid Badge**
+
+@size:
+: small
+
+</CxVariant>
+
+### State Variants
+
+The states of the button. A mobile button has no hover state.
+
+<CxVariant img="mobile-button-state-idle">
+
+#### Idle
+
+The button at rest, ready to be tapped.
+
+</CxVariant>
+
+<CxVariant img="mobile-button-state-press">
+
+#### Press
+
+The button while it is pressed.
+
+</CxVariant>
+
+<CxVariant img="mobile-button-state-disabled">
+
+#### Disabled
+
+The button when it cannot be used. The badge takes a reduced opacity.
+
+**Badge Frame**
+
+@opacity:
+: opacity.context.fg-slight
+
+</CxVariant>

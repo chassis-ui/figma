@@ -1,0 +1,201 @@
+Technical specifications for the Nav Segment components, detailing spacing, sizing, and border radius values across all variants. Use these values when implementing or auditing the component.
+
+<SpecsLegend />
+
+## Nav Segment Item
+
+Spec annotations for the Nav Segment Item, showing padding, gap, and border radius values per size variant.
+
+<ExampleImage img="segment-item-specs" />
+
+<CxSpec>
+
+### 1. Nav Segment Item
+
+@state:
+: idle, hover, disabled
+
+minWidth:
+: size.segment.[size]-main
+
+minHeight:
+: size.segment.[size]-main
+
+verticalPadding:
+: space.segment.[size]-padding-y
+
+horizontalPadding:
+: space.segment.[size]-padding-x
+
+itemSpacing:
+: space.segment.[size]-gap
+
+fill:
+: color.segment.bg-idle
+
+borderRadius:
+: borderRadius.segment.[size]-item
+
+@state:
+: active
+
+_minWidth:_
+: size.segment.[size]-main
+
+_minHeight:_
+: size.segment.[size]-main
+
+_verticalPadding:_
+: space.segment.[size]-padding-y
+
+_horizontalPadding:_
+: space.segment.[size]-padding-x
+
+_itemSpacing:_
+: space.segment.[size]-gap
+
+fill:
+: color.segment.bg-active
+
+_borderRadius:_
+: borderRadius.segment.[size]-item
+
+boxShadow:
+: shadow.segment.item
+
+### 2. Icon Start
+
+@state:
+: idle, hover
+
+height:
+: size.segment.[size]-icon
+
+width:
+: size.segment.[size]-icon
+
+fill:
+: color.segment.fg-idle
+
+@state:
+: active
+
+_height:_
+: size.segment.[size]-icon
+
+_width:_
+: size.segment.[size]-icon
+
+fill:
+: color.segment.fg-active
+
+@state:
+: disabled
+
+_height:_
+: size.segment.[size]-icon
+
+_width:_
+: size.segment.[size]-icon
+
+fill:
+: color.context.default.fg-disabled
+
+### 3. Label Text
+
+@state:
+: idle, hover
+
+fill:
+: color.segment.fg-idle
+
+typography:
+: font.segment.[size]
+
+@state:
+: active
+
+fill:
+: color.segment.fg-active
+
+_typography:_
+: font.segment.[size]
+
+@state:
+: disabled
+
+fill:
+: color.context.default.fg-disabled
+
+_typography:_
+: font.segment.[size]
+
+### 4. Badge Frame
+
+@state:
+: disabled
+
+opacity:
+: opacity.context.fg-slight
+
+### 5. Dropdown Caret
+
+@state:
+: idle, hover
+
+height:
+: size.segment.[size]-icon
+
+width:
+: size.segment.[size]-icon
+
+fill:
+: color.segment.fg-idle
+
+@state:
+: active
+
+_height:_
+: size.segment.[size]-icon
+
+_width:_
+: size.segment.[size]-icon
+
+fill:
+: color.segment.fg-active
+
+@state:
+: disabled
+
+_height:_
+: size.segment.[size]-icon
+
+_width:_
+: size.segment.[size]-icon
+
+fill:
+: color.context.default.fg-disabled
+
+</CxSpec>
+
+## Nav Segments
+
+Spec annotations for the Nav Segments container, showing internal padding and border radius at each size.
+
+<CxSpec>
+
+### 1. Nav Segments
+
+verticalPadding:
+: space.segment.[size]-bar-padding
+
+horizontalPadding:
+: space.segment.[size]-bar-padding
+
+fill:
+: color.segment.bg-bar
+
+borderRadius:
+: borderRadius.segment.[size]-bar
+
+</CxSpec>

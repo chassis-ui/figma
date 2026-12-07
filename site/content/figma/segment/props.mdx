@@ -1,0 +1,80 @@
+Reference for all configurable properties on the Nav Segment components. Each property controls a specific aspect of the component's appearance or behavior.
+
+## Nav Segment Item
+
+Properties available on individual segment items. Configure size, state, and optional elements like icons and badges.
+
+<ExampleImage img="segment-item-props" />
+
+<CxProp>
+
+### size: variant
+
+Controls the overall dimensions and spacing of the segment item.
+
+- large
+- **medium**
+- small
+
+### state: variant
+
+Sets the interaction state of the item to reflect user activity.
+
+- **idle**
+- hover
+- disabled
+- active
+
+### has-icon-start: boolean
+
+Toggles the visibility of a leading icon inside the segment item.
+
+- **true**
+- false
+
+### icon-start-instance: instance-swap
+
+@has-icon-start:
+: true
+
+Swaps the leading icon instance. Only visible when has-icon-start is true.
+
+- **Placeholder Icon**
+
+### has-badge: boolean
+
+Toggles a notification badge on the segment item.
+
+- **true**
+- false
+
+### is-dropdown: boolean
+
+Adds a dropdown indicator, signaling that the item reveals a submenu on click.
+
+- **true**
+- false
+
+</CxProp>
+
+## Nav Segments
+
+Properties available on the segment bar container. Controls the size of all child items and accepts segment items through a slot.
+
+<ExampleImage img="nav-segments-props" />
+
+<CxProp>
+
+### size: variant
+
+Sets the size for all child segment items within the bar.
+
+- large
+- **medium**
+- small
+
+### items: slot
+
+Accepts Nav Segment Item instances as children of the bar.
+
+</CxProp>

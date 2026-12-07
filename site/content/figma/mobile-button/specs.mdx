@@ -1,0 +1,177 @@
+Technical specifications and design system values that define the visual and structural properties of mobile button components. These specifications ensure consistent implementation across design tools and development environments.
+
+<SpecsLegend />
+
+## Mobile Button
+
+Specifications for mobile button elements including measurements, colors, typography, and styling attributes. These values define the core appearance and behavior properties for each mobile button variant.
+
+<ExampleImage img="mobile-button-specs" />
+
+<CxSpec>
+
+### 1. Mobile Button
+
+@type:
+: solid
+
+minHeight:
+: size.button.[size]-main
+
+minWidth:
+: size.button.[size]-main
+
+verticalPadding:
+: space.button.[size]-padding-y
+
+horizontalPadding:
+: space.button.[size]-padding-x
+
+itemSpacing:
+: space.button.[size]-gap
+
+fill:
+: color.button.[context].bg-[state]
+
+borderColor:
+: none
+
+borderRadius:
+: borderRadius.button.[size]
+
+borderWidth:
+: none
+
+@type:
+: simple
+
+fill:
+: color.context.[context].transparent-color
+
+_borderColor:_
+: none
+
+_borderWidth:_
+: none
+
+@type:
+: outline
+
+fill:
+: none
+
+borderColor:
+: color.button.[context].bg-[state]
+
+borderWidth:
+: borderWidth.context.xlarge
+
+### 2. Icon Start
+
+Takes the fill of Label Text.
+
+height:
+: size.button.[size]-icon
+
+width:
+: size.button.[size]-icon
+
+### 3. Label Frame
+
+Text only buttons require additional spacing.
+
+horizontalPadding:
+: space.button.[size]-nudge
+
+### 4. Label Text
+
+@type:
+: solid
+
+fill:
+: color.button.[context].fg-[state]
+
+typography:
+: font.button.[size]
+
+@type:
+: simple
+
+@state:
+: idle, press
+
+fill:
+: color.context.[context].icon-main
+
+@type:
+: simple
+
+@state:
+: disabled
+
+fill:
+: color.context.[context].fg-slight
+
+@type:
+: outline
+
+fill:
+: color.button.[context].bg-[state]
+
+### 5. Badge Frame
+
+@state:
+: idle, press
+
+opacity:
+: none
+
+@state:
+: disabled
+
+opacity:
+: opacity.context.fg-slight
+
+### 6. Caret Icon
+
+Takes the fill of Label Text.
+
+height:
+: size.button.[size]-caret
+
+width:
+: size.button.[size]-caret
+
+### 7. Icon End
+
+Takes the fill of Label Text.
+
+height:
+: size.button.[size]-icon
+
+width:
+: size.button.[size]-icon
+
+### 8. Mobile Icon-Button
+
+Takes the fill and the border of Mobile Button.
+
+minHeight:
+: size.button.[size]-main
+
+minWidth:
+: size.button.[size]-main
+
+verticalPadding:
+: space.button.[size]-padding-y
+
+horizontalPadding:
+: space.button.[size]-padding-y
+
+itemSpacing:
+: space.button.[size]-gap
+
+borderRadius:
+: borderRadius.button.[size]
+
+</CxSpec>

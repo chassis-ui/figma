@@ -1,0 +1,95 @@
+Configurable properties that control the appearance, behavior, and functionality of mobile button components.
+
+## Mobile Button
+
+Properties that define the visual state and interactive behavior of mobile button elements. Mobile Icon-Button has the same variants, has-badge and is-dropdown, and takes its icon from icon-instance.
+
+<ExampleImage img="mobile-button-props" />
+
+<CxProp>
+
+### context: variant
+
+Controls the visual style and semantic meaning of the button based on its intended purpose and importance.
+
+- **primary**
+- danger
+- white
+
+### type: variant
+
+Controls the background and border treatment of the button: filled, plain or outlined.
+
+- **solid**
+- simple
+- outline
+
+### size: variant
+
+Controls the dimensional scale and proportional relationships of the button component.
+
+- large
+- **medium**
+- small
+
+### state: variant
+
+Controls the interactive state and visual feedback of the button based on user interaction.
+
+- **idle**
+- press
+- disabled
+
+### has-icon-start: boolean
+
+Controls the visibility of an icon element positioned before the button label.
+
+- **true**
+- false
+
+### icon-start-instance: instance-swap
+
+@has-icon-start:
+: true
+
+Specifies which icon component to display when has-icon-start property is enabled.
+
+- **Placeholder Icon**
+
+### has-badge: boolean
+
+Controls the visibility of a badge element positioned after the button label for displaying counts or notifications.
+
+- **true**
+- false
+
+### is-dropdown: boolean
+
+Controls the visibility of a dropdown indicator that signals additional actions or options.
+
+- **true**
+- false
+
+### has-icon-end: boolean
+
+Controls the visibility of an icon element positioned after the button label.
+
+- **true**
+- false
+
+### icon-end-instance: instance-swap
+
+@has-icon-end:
+: true
+
+Specifies which icon component to display when has-icon-end property is enabled.
+
+- **Placeholder Icon**
+
+### icon-instance: instance-swap
+
+Specifies which icon component to display in Mobile Icon-Button, which has no label.
+
+- **Placeholder Icon**
+
+</CxProp>
