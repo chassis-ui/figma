@@ -3,7 +3,7 @@ import { loadConfig } from '@chassis-ui/docs'
 import { chassisDocs } from '@chassis-ui/docs/integration'
 import { remarkDefinitionList, defListHastHandlers } from 'remark-definition-list'
 import { chassis } from './src/libs/astro'
-import { remarkCxSpec } from './src/libs/remark'
+import { remarkCxSpec, remarkHeadingIds } from './src/libs/remark'
 import { rehypeCxSpec, rehypeCxVariant, rehypeCxToken, rehypeCxProp } from './src/libs/rehype'
 
 const root = import.meta.dirname
@@ -23,7 +23,7 @@ export default defineConfig({
     chassisDocs({
       config,
       markdown: {
-        remarkPlugins: [remarkCxSpec, remarkDefinitionList],
+        remarkPlugins: [remarkCxSpec, remarkHeadingIds, remarkDefinitionList],
         rehypePlugins: [rehypeCxSpec, rehypeCxVariant, rehypeCxToken, rehypeCxProp],
         remarkRehype: {
           handlers: defListHastHandlers
