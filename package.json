@@ -89,7 +89,7 @@
     "remark": "^15.0.1",
     "remark-definition-list": "^2.0.1",
     "remark-html": "^16.0.1",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "stylelint": "^16.26.1",
     "stylelint-config-twbs-bootstrap": "^16.1.0",
     "typescript": "^6.0.3",
